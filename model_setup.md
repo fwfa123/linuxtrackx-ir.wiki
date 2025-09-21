@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.670839
----
-
 Model setup
 
 The second step to take is to select the "model" to use. Model is sort of a marker, attached to ones head, simplifying the head pose determination (unless you are using face-tracking, then the "model" is your face).

@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.629182
----
-
 Hall Of Fame
 
 # Hall Of Fame

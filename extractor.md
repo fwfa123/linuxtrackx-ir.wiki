@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.640233
----
-
 NP Firmware Extractor
 
 # NP Firmware Extractor

@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.644691
----
-
 Welcome!
 
 # Welcome to LinuxTrack X-IR v0.99.25!

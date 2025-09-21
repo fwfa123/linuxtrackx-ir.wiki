@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.703545
----
-
 Device setup
 
 The first step in Linuxtrack configuration is selection of the tracking device.

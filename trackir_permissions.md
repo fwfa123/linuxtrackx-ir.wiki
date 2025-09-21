@@ -1,8 +1,3 @@
----
-converted_from: html
-conversion_date: 2025-09-21T14:46:46.656656
----
-
 TrackIR Permission Setup
 
 # TrackIR Permission Setup
