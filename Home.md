@@ -23,6 +23,7 @@ Supported device types are the following:
 # TrackIR/SmartNav Setup
 
 *TrackIR setup.*
+![TrackIR setup.](images/Trackir.png)
 
 When you intend to use TrackIR on Linux, most probably you'll need to get access rights to the device.
 The easiest way to do that, is to install the 99-TIR.rules file (comes with LinuxTrack X-IR) to the udev rules
