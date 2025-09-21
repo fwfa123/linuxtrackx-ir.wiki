@@ -181,3 +181,14 @@ and it contains the following files:
 The haiku verses are used by most games to verify that there is a TrackIR software on the other side. It was used to prevent other programs from emulating the interface (most notably FreeTrack). The claim was based on the fact, that those strings contain NP's trademark and they are copyrighted. My belief is, that since most games refuse to work without it, it is a part of the interface and therefore not copyright-able in order to provide means of interoperability. Also Fair use should be applicable in this case.
 
 The gamedata.txt list is extracted from file sgl.dat; the file is encrypted using RC4 stream cipher, using first 5 bytes in MD5 hash of string "NaturalPoint" as a key. The payload is XML, containing data on supported games, of which the only relevant part is a game ID, its name and for games using the "enhanced" interface there are communication keys. The Linuxtrack-Wine bridge uses this info to determine game's name when passed its ID and the keys to emulate the enhanced interface when necessary.
+
+## Additional Images
+![TrackIR Firmware Extractor.](images/Extractor.png)
+![Firmware extraction step 1.](images/firmware_step1.png)
+![Firmware extraction step 2.](images/firmware_step2.png)
+![Firmware extraction step 3.](images/firmware_step3.png)
+![Firmware extraction step 4.](images/firmware_step4.png)
+![Firmware extraction step 5 or MFC42 installation step 4.](images/firmware_step5_mfc42_step4.png)
+![MFC42 installation step 1.](images/mfc42_install_step1.png)
+![MFC42 installation step 2.](images/mfc42_install_step2.png)
+![MFC42 installation step 3.](images/mfc42_install_step3.png)

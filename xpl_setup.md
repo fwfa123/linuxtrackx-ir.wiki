@@ -82,3 +82,7 @@ Should you encounter any problems, please follow these steps:
 
 Should you encounter any problems getting this to work, please contact me first, so I can determine where
 the problem is.
+
+## Additional Images
+![XPlane plugin browse.](images/XplBrowse.png)
+![XPlane plugin install.](images/XplInstall.png)

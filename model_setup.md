@@ -57,3 +57,7 @@ Move the slider to the left extreme and observe the Z axis (back/forth movement)
 The spot you are looking for is somewhere in between the two. Move the slider to the middle and see what the response is in there; for example the look left moves the cross to the right - which is the same direction as the leftmost slider extreme. That means, that the sweet spot lies in the second half of the interval (in this example). Now you can continue by repeating the halving it, or just try moving the slider around in small increments to minimize the movement.
 
 Repeat the above steps for both (3-point Cap)/all three (3-point Clip) sliders to reduce the amount of the unwanted movements; if the result doesn't satisfy you, you can remove the rest of it by increasing the dead-zone for the axis of interest.
+
+## Additional Images
+![Model setup.](images/Model.png)
+![Model creation.](images/ModelCreate.png)

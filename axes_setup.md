@@ -49,3 +49,7 @@ The higher the sensitivity is, the smaller head movement will be necessary for t
 Dead-zone allows you to specify size of the region around the center position, where the output is ignored.
 
 Smoothing slider can be used to give the particular axis additional amount of smoothing.
+
+## Additional Images
+![Tracking setup.](images/Tracking.png)
+![Determine axis setup.](images/DetAxis.png)

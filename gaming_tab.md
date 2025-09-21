@@ -217,3 +217,13 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 For advanced users, the Gaming tab provides additional configuration options through the "Advanced..." dropdown. These options allow for custom Wine prefix management, manual installation paths, and debugging settings that can help resolve complex setup issues.
 
 For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor.htm "TrackIR Firmware/Wine Integration Setup") guide.
+
+## Additional Images
+![AntimicroX setup for gaming.](images/Antimicrox1.png)
+![AntimicroX mapping.](images/Antimicrox2.png)
+![Joystick button setup 1.](images/JoyButtonsSetup1.png)
+![Joystick button setup 2.](images/JoyButtonsSetup2.png)
+![Joystick button setup 3.](images/JoyButtonsSetup3.png)
+![Joystick button setup 4.](images/JoyButtonsSetup4.png)
+![Joystick button setup 5.](images/JoyButtonsSetup5.png)
+![Keyboard setup for gaming.](images/KeysSetup1.png)

@@ -129,3 +129,8 @@ If you encounter issues with the Wine installation:
 2. Verify Wine development tools: `winegcc --version`
 3. Test the build process: `make distclean && ./configure --prefix=/opt && make`
 4. Check generated files: Look for .exe.so and .dll.so files in build directories
+
+## Additional Images
+![Face tracker setup.](images/Facetracker.png)
+![Webcam setup.](images/Webcam.png)
+![Wiimote setup.](images/Wiimote.png)

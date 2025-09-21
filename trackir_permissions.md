@@ -111,3 +111,7 @@ The TrackIR permission installation process:
 - **Enables automatic device detection** when TrackIR is connected
 
 Once properly installed, you won't see the permission setup dialog again, and your TrackIR device will work seamlessly with LinuxTrack X-IR.
+
+## Additional Images
+![TrackIR Permission Setup additional view.](images/trackir_permissions-1a.png)
+![TrackIR Permission Setup reboot instruction.](images/trackir_permissions-reboot.png)

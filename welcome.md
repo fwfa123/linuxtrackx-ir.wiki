@@ -73,3 +73,7 @@ Should you encounter a bug, please take a few minutes and file a bug report at t
 - **Build System**: Modern autotools + CMake support
 
 - **Security Features**: PIE, stack protector, fortify source enabled
+
+## Additional Images
+![3D preview.](images/3dPreview.png)
+![Camera preview window.](images/CamPreview.png)
