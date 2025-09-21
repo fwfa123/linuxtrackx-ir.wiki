@@ -58,7 +58,7 @@ To proceed with the installation:
 
 If you start LinuxTrack X-IR without a TrackIR device connected and then plug it in later, you can trigger the permission setup by clicking the **"Refresh"** button in the Device Setup tab.
 
-![TrackIR Permission Setup dialog triggered by refresh button](images/JoyButtonsSetup1.png)
+![TrackIR Permission Setup dialog triggered by refresh button](images/trackir_permissions-1a.png)
 
 This will show the same permission setup dialog, allowing you to install the required udev rules and add your user to the necessary groups.
 
@@ -66,7 +66,7 @@ This will show the same permission setup dialog, allowing you to install the req
 
 After successfully installing the TrackIR permissions, you'll see a completion dialog with important next steps.
 
-*Installation Complete dialog showing next steps*
+![Installation Complete dialog showing next steps](images/trackir_permissions-reboot.png)
 
 The installation process will:
 
@@ -268,7 +268,7 @@ When done with axes setup, you can jump to the [Tracking Setup](axes_setup "Trac
 
 ## Wiimote Setup
 
-*Wiimote setup.*
+![Wiimote setup](images/Wiimote.png)
 
 If Wiimote is the tracking device of your choice, first of all, make sure you have the Wiimote
 server running (comes along with Linuxtrack) and connected to the Wiimote.
@@ -286,7 +286,7 @@ Running state (in this state you are going to spend most of the time after all).
 
 ## Web-cam Setup
 
-*Webcam setup.*
+![Webcam setup](images/Webcam.png)
 
 To configure a web-cam, first of all you have to set the **Pixel Format**.
 The preferred format is YUYV (native UVC web-cam format), but you can experiment and see
@@ -305,7 +305,7 @@ On Linux you can use the guvcview for this purpose.
 
 ## Web-cam Setup for face tracking
 
-*Facetracker setup.*
+![Facetracker setup](images/Facetracker.png)
 
 To configure a web-cam, first of all you have to set the **Pixel Format**.
 The preferred format is YUYV (native UVC web-cam format), but you can experiment and see
@@ -332,7 +332,7 @@ less reliable. Just try it out and see how does it work for you.
 
 ## Starting the tracking for the first time
 
-*Camera preview window.*
+![Camera preview window](images/CamPreview.png)
 
 To start the tracking, switch to the **Tracking window**.
 There you can start, pause and stop the tracking and there is a button to recenter the tracker

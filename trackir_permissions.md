@@ -26,7 +26,7 @@ To proceed with the installation:
 
 If you start LinuxTrack X-IR without a TrackIR device connected and then plug it in later, you can trigger the permission setup by clicking the **"Refresh"** button in the Device Setup tab.
 
-![TrackIR Permission Setup dialog triggered by refresh button](images/JoyButtonsSetup1.png)
+![TrackIR Permission Setup dialog triggered by refresh button](images/trackir_permissions-1a.png)
 
 This will show the same permission setup dialog, allowing you to install the required udev rules and add your user to the necessary groups.
 
@@ -109,7 +109,3 @@ The TrackIR permission installation process:
 - **Enables automatic device detection** when TrackIR is connected
 
 Once properly installed, you won't see the permission setup dialog again, and your TrackIR device will work seamlessly with LinuxTrack X-IR.
-
-## Additional Images
-![TrackIR Permission Setup additional view.](images/trackir_permissions-1a.png)
-![TrackIR Permission Setup reboot instruction.](images/trackir_permissions-reboot.png)

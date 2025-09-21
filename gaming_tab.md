@@ -164,7 +164,7 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 
 **Launch AntiMicroX:** Start AntiMicroX. You should see "LinuxTrack uinput-abs (Joystick 1)" appear in the device list.
 
-![AntiMicroX interface showing Linuxtrack detected as joystick with unconfigured axes](images/JoyButtonsSetup1.png)
+![AntiMicroX interface showing Linuxtrack detected as joystick with unconfigured axes](images/Antimicrox1.png)
 
 **Axis Mapping:** AntiMicroX will recognize the following Linuxtrack axes:
 
@@ -196,7 +196,7 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 
 **Profiles:** Save different profiles for different games to quickly switch between configurations.
 
-![AntiMicroX axis configuration dialog showing YAW axis setup with dead zone and mapping options](images/DetAxis.png)
+![AntiMicroX axis configuration dialog showing YAW axis setup with dead zone and mapping options](images/Antimicrox2.png)
 
 **Axis Configuration:** Click on any axis to open the configuration dialog. Here you can set dead zones, maximum zones, and map the axis to keyboard keys, mouse movements, or other joystick inputs. The example shows YAW axis configuration with number keypad mapping (KP\_8/KP\_2 for up/down movement).
 
@@ -216,12 +216,4 @@ For advanced users, the Gaming tab provides additional configuration options thr
 
 For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide.
 
-## Additional Images
-![AntimicroX setup for gaming.](images/Antimicrox1.png)
-![AntimicroX mapping.](images/Antimicrox2.png)
-![Joystick button setup 1.](images/JoyButtonsSetup1.png)
-![Joystick button setup 2.](images/JoyButtonsSetup2.png)
-![Joystick button setup 3.](images/JoyButtonsSetup3.png)
-![Joystick button setup 4.](images/JoyButtonsSetup4.png)
-![Joystick button setup 5.](images/JoyButtonsSetup5.png)
-![Keyboard setup for gaming.](images/KeysSetup1.png)
+

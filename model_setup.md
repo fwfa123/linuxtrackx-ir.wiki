@@ -58,6 +58,3 @@ The spot you are looking for is somewhere in between the two. Move the slider to
 
 Repeat the above steps for both (3-point Cap)/all three (3-point Clip) sliders to reduce the amount of the unwanted movements; if the result doesn't satisfy you, you can remove the rest of it by increasing the dead-zone for the axis of interest.
 
-## Additional Images
-![Model setup.](images/Model.png)
-![Model creation.](images/ModelCreate.png)

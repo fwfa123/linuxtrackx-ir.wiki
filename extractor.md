@@ -24,17 +24,17 @@ LinuxTrack X-IR provides a streamlined process for extracting TrackIR firmware a
 
 ### Step 2: Continue the installation from the TrackIR.exe using automated process using Wine
 
-*Step 2: Complete the installation from NaturalPoint exe file*
+[Step 2: Complete the installation from NaturalPoint exe file](images/firmware_step2.png)
 
 ### Step 3: Continue Installation Method
 
-*Step 3: Follow the instructions from the installer*
+[Step 3: Follow the instructions from the installer](images/firmware_step3.png)
 
 **Action Required:** Choose agree and continue the installation.
 
 ### Step 4: mfc42.dll and mfc42u.dll Installation Process
 
-![Step 4: Winetricks MFC42 installation process](images/wine.png)
+![Step 4: Winetricks MFC42 installation process](images/firmware_step4.png)
 
 **Action Required:** Install MFC42 libraries using winetricks.
 
@@ -60,13 +60,13 @@ Once selected, the system automatically selects the appropriate extraction metho
 
 ### Step 5: MFC42 Installation Options
 
-*Step 5: Alternative MFC42 installation for Arch Linux*
+[Step 5: Alternative MFC42 installation for Arch Linux](images/mfc42_install_step1.png)
 
 ### Continue with MFC42 Installation Steps
 
 #### Step 2: Winetricks Automated Installation Progress
 
-![MFC42 Installation Step 2: Winetricks installation progress](images/wine.png)
+![MFC42 Installation Step 2: Winetricks installation progress](images/mfc42_install_step2.png)
 
 **Action Required:** Wait for the installation to complete.
 
@@ -74,7 +74,7 @@ Once selected, the system automatically selects the appropriate extraction metho
 
 #### Step 3: Installation Completion
 
-*MFC42 Installation Step 3: Completion confirmation*
+[MFC42 Installation Step 3: Completion confirmation](images/mfc42_install_step3.png)
 
 **Action Required:** Confirm successful installation.
 
@@ -82,7 +82,7 @@ Once selected, the system automatically selects the appropriate extraction metho
 
 #### Step 3: Installation Completion
 
-*Installation completed*
+[Installation completed](images/firmware_step5_mfc42_step4.png)
 
 **Action Required:** Confirm successful installation.
 
@@ -180,13 +180,3 @@ The haiku verses are used by most games to verify that there is a TrackIR softwa
 
 The gamedata.txt list is extracted from file sgl.dat; the file is encrypted using RC4 stream cipher, using first 5 bytes in MD5 hash of string "NaturalPoint" as a key. The payload is XML, containing data on supported games, of which the only relevant part is a game ID, its name and for games using the "enhanced" interface there are communication keys. The Linuxtrack-Wine bridge uses this info to determine game's name when passed its ID and the keys to emulate the enhanced interface when necessary.
 
-## Additional Images
-![TrackIR Firmware Extractor.](images/Extractor.png)
-![Firmware extraction step 1.](images/firmware_step1.png)
-![Firmware extraction step 2.](images/firmware_step2.png)
-![Firmware extraction step 3.](images/firmware_step3.png)
-![Firmware extraction step 4.](images/firmware_step4.png)
-![Firmware extraction step 5 or MFC42 installation step 4.](images/firmware_step5_mfc42_step4.png)
-![MFC42 installation step 1.](images/mfc42_install_step1.png)
-![MFC42 installation step 2.](images/mfc42_install_step2.png)
-![MFC42 installation step 3.](images/mfc42_install_step3.png)

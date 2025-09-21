@@ -48,6 +48,4 @@ Dead-zone allows you to specify size of the region around the center position, w
 
 Smoothing slider can be used to give the particular axis additional amount of smoothing.
 
-## Additional Images
-![Tracking setup.](images/Tracking.png)
-![Determine axis setup.](images/DetAxis.png)
+

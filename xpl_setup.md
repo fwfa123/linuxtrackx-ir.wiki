@@ -17,19 +17,19 @@ through Settings / Joystick, Keys & Equipment menu in X-Plane.
 Press the desired joystick button, then check the check-box next to the tabs (under the mouse pointer
 in the screen-shot above) and the following dialog will appear.
 
-![Joystick button sectionopen dialog.](images/JoyButtonsSetup1.png)
+![Joystick button sectionopen dialog.](images/JoyButtonsSetup2.png)
 
 Click the combo-box in the upper part of the dialog and select X System folder.
 
-*Linuxtrack section selected.*
+![Linuxtrack section selected](images/JoyButtonsSetup3.png)
 
 Select the linuxtrack line in the lower part of the dialog.
 
-*Command selection.*
+![Command selection](images/JoyButtonsSetup4.png)
 
 Finally select the desired command (ltr\_run, ltr\_pause or ltr\_recenter).
 
-![Joystick button set.](images/JoyButtonsSetup1.png)
+![Joystick button set.](images/JoyButtonsSetup5.png)
 
 Repeat those steps for other actions (pause, recenter) and when done, just close the window and now you
 can control Linuxtrack using the new bindings.
@@ -80,7 +80,3 @@ Should you encounter any problems, please follow these steps:
 
 Should you encounter any problems getting this to work, please contact me first, so I can determine where
 the problem is.
-
-## Additional Images
-![XPlane plugin browse.](images/XplBrowse.png)
-![XPlane plugin install.](images/XplInstall.png)
