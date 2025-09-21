@@ -1,6 +1,4 @@
-Linuxtrack interface
-
-# LinuxTrack X-IR Interface
+# Linuxtrack Interface
 
 **LinuxTrack X-IR v0.99.25** provides a comprehensive interface allowing developers to incorporate head-tracking into their applications. This interface is compatible with the original LinuxTrack API and has been maintained for backward compatibility while adding modern features.
 

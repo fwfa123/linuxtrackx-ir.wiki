@@ -1,5 +1,3 @@
-What's new?
-
 # What's new?
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.

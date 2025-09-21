@@ -1,5 +1,3 @@
-Hall Of Fame
-
 # Hall Of Fame
 
 **tulth** (x-plane.org forum)

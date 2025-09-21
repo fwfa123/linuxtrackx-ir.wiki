@@ -1,5 +1,3 @@
-TrackIR Permission Setup
-
 # TrackIR Permission Setup
 
 When using TrackIR devices with LinuxTrack X-IR on Linux, you need to install udev rules to grant your user account permission to access the TrackIR hardware. This guide explains the permission installation process and troubleshooting steps.

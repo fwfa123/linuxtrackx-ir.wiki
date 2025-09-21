@@ -1,6 +1,4 @@
-NP Firmware Extractor
-
-# NP Firmware Extractor
+# TrackIR Firmware and Wine Integration Setup
 
 Some NP devices (TrackIR4+ and SmartNav4) require a firmware that has to be loaded each time the device is started. Also the Linuxtrack-Wine bridge utilizes some informations contained in the package (the infamous poetry, list of supported games along with their IDs and keys for the "enhanced" interface). The firmware is extracted using Wine from the TrackIR windows package downloaded directly from NP.
 

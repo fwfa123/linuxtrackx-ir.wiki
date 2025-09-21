@@ -1,4 +1,4 @@
-Model setup
+# Model Setup
 
 The second step to take is to select the "model" to use. Model is sort of a marker, attached to ones head, simplifying the head pose determination (unless you are using face-tracking, then the "model" is your face).
 
@@ -22,7 +22,7 @@ There are several predefined models - "NP TrackClip", "NP TrackClip Pro", "Face"
 
 If none of the predefined models suits you, you can define your own.
 
-# Model Creation
+## Model Creation
 
 Press the **Create New** button and the new model creation form will pop up.
 
@@ -40,11 +40,11 @@ Type your model's name to the **Model Name** box and then select the appropriate
 
 Now fill-in the model dimensions (where applicable) according to the diagram (all dimensions are in millimeters). The last thing to do is to select, if the model uses LEDs (obviously with the exception of face model type) - if it does, check the **Model with LEDs** check-box. After pressing the **Create** button, the new model should become available in the **Model Name** combo-box for you to select it.
 
-# Model Tweaking
+## Model Tweaking
 
 To minimize unwanted viewpoint movement while panning, you can tweak the 3-point Clip and 3-point Cap model. Note however, that the movement can't be fully suppressed, both due to the head movement model simplification (assuming that all panning is done using a single joint) and also due to the human's inability to stand absolutely still while turning the head. Note also that turning the head inherently contains some viewpoint movement - for example look down at your shoes and realize that your viewpoint shifted forward and down...
 
-## Model tweaking procedure
+### Model tweaking procedure
 
 Both three point model types share the same system of tweaking - there are several sliders, that allow you to adjust the model's center-point and minimize the unwanted movement.
 

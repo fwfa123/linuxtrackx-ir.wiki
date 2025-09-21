@@ -1,6 +1,4 @@
-Mickey setup
-
-# Mickey setup
+# Virtual Mouse Setup
 
 Mickey is a program creating a virtual mouse in the system, allowing you to controll the mouse cursor with your head.
 For the time being, it is available only on Linux, but Mac version should be available in the future.
@@ -20,7 +18,7 @@ When that is done, you should restart the machine to let the udev rule do its jo
 
 Now you can start Mickey - please consult its documentation for the rest of the setup.
 
-# Additional tips for Mickey
+## Additional tips for Mickey
 
 Mickey can use any of the devices Linuxtrack supports; however only SmatrNav 4 device allows you to also perform clicks - using additional
 periferies like foot pedals or sip'n'puff switches.

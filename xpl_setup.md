@@ -1,15 +1,13 @@
-X-Plane plug-in setup
-
-# X-Plane plug-in setup
+# X-Plane Plugin Setup
 
 When you have the X-Plane plug-in installed according to the [X-Plane plug-in
-installation](misc.htm#XplInstall "X-Plane plug-in
+installation](misc#XplInstall "X-Plane plug-in
 installation"), a short setup is needed in order to use it - keys or joystick buttons have to be bound
 in order to start, stop, recenter and pause the
 tracking. Please note, that the setup of tracking parameters (sensitivities, ...) is done in the Linuxtrack GUI,
 X-Plane plug-in doesn't have any means to do that.
 
-# Joystick buttons setup
+## Joystick buttons setup
 
 Joystick buttons are setup using Buttons : Adv pane in the Joystick & Equipment window, that is accessible
 through Settings / Joystick, Keys & Equipment menu in X-Plane.
@@ -36,7 +34,7 @@ Finally select the desired command (ltr\_run, ltr\_pause or ltr\_recenter).
 Repeat those steps for other actions (pause, recenter) and when done, just close the window and now you
 can control Linuxtrack using the new bindings.
 
-# Keyboard bindings setup
+## Keyboard bindings setup
 
 Keyboard bindings are setup pretty much in the same way - use Keys pane in the Joystick & Equipment window,
 that is accessible through Settings / Joystick, Keys & Equipment menu.
@@ -50,7 +48,7 @@ You can also press Add new key assignment button in the middle bottom, that will
 just press the newly created button and then press the key (or key combination) that you want to assign to it.
 Then again select the desired binding.
 
-# Pilot View interface
+## Pilot View interface
 
 Recent Linuxtrack versions contain an interface, allowing Linuxtrack's X-Plane plug-in to communicate with
 Pilot View plug-in(version 1.7+) by Sandy Barbour.
@@ -67,7 +65,7 @@ EngineVibration = 1
 
 When done, start X-Plane and start the tracking - now, when Pilot View plug-in is enabled, the tracking should work.
 
-## Troubleshooting Pilot View interface
+### Troubleshooting Pilot View interface
 
 Should you encounter any problems, please follow these steps:
 

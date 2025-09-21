@@ -1,6 +1,6 @@
 # Linuxtrack X-IR
 
-- [[Home]]
+- [[Home|Home]]
 - [[What's new|news]]
 - [[Hall Of Fame|hall_of_fame]]
 - [[Tracker Setup|dev_setup]]

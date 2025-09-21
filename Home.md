@@ -1,4 +1,4 @@
-Device setup
+# Linuxtrack X-IR - Tracker Setup
 
 The first step in Linuxtrack configuration is selection of the tracking device.
 Select the device of your choice from the "**Tracking device**" combo box and the device
@@ -14,13 +14,13 @@ change the **Camera Orientation** to match your device's orientation.
 
 Supported device types are the following:
 
-[TrackIR Setup (including SmartNav devices)](#TIR "TrackIR Setup (including SmartNav devices)")
-[HID device setup](#JOY "HID device setup")
-[Wiimote Setup](#Wiimote "Wiimote Setup")
-[Web-cam Setup](#Web-cam "Web-cam Setup")
-[Web-cam Setup for face tracking](#Web-cam_ft "Web-cam Setup for face tracking")
+[TrackIR Setup (including SmartNav devices)](#trackir-setup-including-smartnav-devices)
+[HID device setup](#hid-device-setup)
+[Wiimote Setup](#wiimote-setup)
+[Web-cam Setup](#web-cam-setup)
+[Web-cam Setup for face tracking](#web-cam-setup-for-face-tracking)
 
-# TrackIR/SmartNav Setup
+## TrackIR/SmartNav Setup
 
 *TrackIR setup.*
 ![TrackIR setup.](images/Trackir.png)
@@ -30,11 +30,11 @@ The easiest way to do that, is to install the 99-TIR.rules file (comes with Linu
 directory (on Ubuntu it is /lib/udev/rules, but other distros might differ a bit in this respect).
 When the rule is there, just re-plug the TrackIR and you should be able to access it.
 
-# TrackIR Permission Setup
+## TrackIR Permission Setup
 
 When using TrackIR devices with LinuxTrack X-IR on Linux, you need to install udev rules to grant your user account permission to access the TrackIR hardware. This guide explains the permission installation process and troubleshooting steps.
 
-## Initial Permission Setup
+### Initial Permission Setup
 
 The first time you start LinuxTrack X-IR with a TrackIR device connected, you'll see a permission setup dialog if the required udev rules are not installed.
 
@@ -54,7 +54,7 @@ To proceed with the installation:
 2. Enter your sudo password when prompted
 3. Wait for the installation to complete
 
-## Permission Setup After Refresh
+### Permission Setup After Refresh
 
 If you start LinuxTrack X-IR without a TrackIR device connected and then plug it in later, you can trigger the permission setup by clicking the **"Refresh"** button in the Device Setup tab.
 
@@ -62,7 +62,7 @@ If you start LinuxTrack X-IR without a TrackIR device connected and then plug it
 
 This will show the same permission setup dialog, allowing you to install the required udev rules and add your user to the necessary groups.
 
-## Completing the Installation
+### Completing the Installation
 
 After successfully installing the TrackIR permissions, you'll see a completion dialog with important next steps.
 
@@ -76,7 +76,7 @@ The installation process will:
 
 - Configure system permissions for hardware access
 
-## Required Actions After Installation
+### Required Actions After Installation
 
 For the permission changes to take effect, you must:
 
@@ -85,11 +85,11 @@ For the permission changes to take effect, you must:
 
 You can choose to log out immediately by clicking **"Yes"** in the completion dialog, or click **"No"** to log out manually later.
 
-## Troubleshooting
+### Troubleshooting
 
 If the permission setup dialog appears again after completing the installation and following the required steps, try these troubleshooting steps:
 
-### Step 1: Verify Installation
+#### Step 1: Verify Installation
 
 Check if the udev rules were installed correctly:
 
@@ -98,7 +98,7 @@ ls -la /lib/udev/rules.d/99-TIR.rules
 ls -la /lib/udev/rules.d/99-Mickey.rules
 ```
 
-### Step 2: Check Group Membership
+#### Step 2: Check Group Membership
 
 Verify your user is in the required groups:
 
@@ -108,7 +108,7 @@ groups $USER
 
 You should see groups like `input`, `plugdev`, or similar hardware access groups.
 
-### Step 3: Reboot System
+#### Step 3: Reboot System
 
 If the permission dialog continues to appear after logging out and back in, try rebooting your system:
 
@@ -117,7 +117,7 @@ If the permission dialog continues to appear after logging out and back in, try 
 3. After reboot, start LinuxTrack X-IR
 4. Connect your TrackIR device
 
-### Step 4: Manual Installation
+#### Step 4: Manual Installation
 
 If automatic installation fails, you can install the udev rules manually:
 
@@ -128,7 +128,7 @@ sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
 
-## What the Installation Does
+### What the Installation Does
 
 The TrackIR permission installation process:
 
@@ -142,17 +142,17 @@ The TrackIR permission installation process:
 
 Once properly installed, you won't see the permission setup dialog again, and your TrackIR device will work seamlessly with LinuxTrack X-IR.
 
-[Now you can try to start the tracking to verify the device is set up correctly.](#StartTracking "Now you can try to start the tracking to verify the device is set up correctly.")
+[Now you can try to start the tracking to verify the device is set up correctly.](#starting-the-tracking-for-the-first-time)
 
-# Gaming Platform Integration Setup
+## Gaming Platform Integration Setup
 
 ![Gaming tab interface showing prerequisites, testing, and server configuration](images/gaming_tab.png)
 
 LinuxTrack X-IR v0.99.22+ includes comprehensive gaming platform integration for seamless Wine Bridge installation across different gaming platforms. The new Gaming tab provides centralized access to all gaming-related functionality.
 
-For detailed instructions on setting up TrackIR firmware and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor.htm "TrackIR Firmware/Wine Integration Setup") guide.
+For detailed instructions on setting up TrackIR firmware and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide.
 
-## Prerequisites for Wine Bridge
+### Prerequisites for Wine Bridge
 
 Before setting up Wine Bridge integration, ensure you have the following prerequisites:
 
@@ -162,7 +162,7 @@ Before setting up Wine Bridge integration, ensure you have the following prerequ
 
 The Gaming tab shows live status of these prerequisites and provides one-click installation/repair options when needed.
 
-## Steam Proton Integration
+### Steam Proton Integration
 
 LinuxTrack X-IR automatically detects Steam installations and Proton versions, including:
 
@@ -182,7 +182,7 @@ To set up Wine Bridge for Steam games:
 4. Click **Install Wine Bridge**
 5. The system will automatically detect your Steam installation and install Wine Bridge to the appropriate location
 
-## Lutris Integration
+### Lutris Integration
 
 LinuxTrack X-IR provides complete Lutris integration with:
 
@@ -202,7 +202,7 @@ To set up Wine Bridge for Lutris games:
 4. Click **Install Wine Bridge**
 5. The system will detect your Lutris installation and Wine prefixes automatically
 
-## Custom Wine Prefix Setup
+### Custom Wine Prefix Setup
 
 For custom Wine prefixes not managed by Steam or Lutris:
 
@@ -212,7 +212,7 @@ For custom Wine prefixes not managed by Steam or Lutris:
 4. Choose your custom Wine prefix location
 5. Click **Install Wine Bridge**
 
-## Testing Wine Bridge Installation
+### Testing Wine Bridge Installation
 
 The Gaming tab includes comprehensive testing functionality:
 
@@ -232,7 +232,7 @@ To test Wine Bridge installation:
 4. Select a game from the list
 5. Launch the game to verify head tracking works
 
-## Cross-Distribution Compatibility
+### Cross-Distribution Compatibility
 
 LinuxTrack X-IR v0.99.22+ includes enhanced cross-distribution support:
 
@@ -244,7 +244,7 @@ LinuxTrack X-IR v0.99.22+ includes enhanced cross-distribution support:
 
 - **Flatpak Support**: Seamless integration with sandboxed gaming platforms
 
-# HID device setup
+## HID device setup
 
 Linuxtrack allows you to use a HID device (joystick, ED tracker, ...) as a source of headtracking information
 (at the moment Linux only).
@@ -264,9 +264,9 @@ different rotation/movement, then select it as a source for the appropriate rota
 "backwards", go to the **Tracking Setup** pane and check the **Invert** checkbox for the rotation/movment in
 question. In the **3D View** confirm that the axis work as expected and move to the next one.
 
-When done with axes setup, you can jump to the [Tracking Setup](axes_setup.htm "Tracking Setup") chapter.
+When done with axes setup, you can jump to the [Tracking Setup](axes_setup "Tracking Setup") chapter.
 
-# Wiimote Setup
+## Wiimote Setup
 
 *Wiimote setup.*
 
@@ -282,9 +282,9 @@ running/paused tracker. Just select which LEDs should be on in the Running state
 the Paused state. However, if the battery life is crucial for you, you should turn all LEDs off at least in the
 Running state (in this state you are going to spend most of the time after all).
 
-[Now you can try to start the tracking to verify the device is set up correctly.](#StartTracking "Now you can try to start the tracking to verify the device is set up correctly.")
+[Now you can try to start the tracking to verify the device is set up correctly.](#starting-the-tracking-for-the-first-time)
 
-# Web-cam Setup
+## Web-cam Setup
 
 *Webcam setup.*
 
@@ -301,9 +301,9 @@ To ensure best frame rate (stable and high), it is recommended to turn at least 
 Then set the exposure manually and tweak the rest of parameters (brightness, contrast, ...) to get good picture.
 On Linux you can use the guvcview for this purpose.
 
-[Now you can try to start the tracking to verify the device is set up correctly.](#StartTracking "Now you can try to start the tracking to verify the device is set up correctly.")
+[Now you can try to start the tracking to verify the device is set up correctly.](#starting-the-tracking-for-the-first-time)
 
-# Web-cam Setup for face tracking
+## Web-cam Setup for face tracking
 
 *Facetracker setup.*
 
@@ -328,9 +328,9 @@ find them in the following paths:
 You should choose a frontal face detection cascade. If you are short on CPU power, try the LBP cascade
 **lbpcascade\_frontalface.xml** - it consumes much less CPU, but the tracking is said to be a bit
 less reliable. Just try it out and see how does it work for you.
-[Now you can try to start the tracking to verify the device is set up correctly.](#StartTracking "Now you can try to start the tracking to verify the device is set up correctly.")
+[Now you can try to start the tracking to verify the device is set up correctly.](#starting-the-tracking-for-the-first-time)
 
-# Starting the tracking for the first time
+## Starting the tracking for the first time
 
 *Camera preview window.*
 
@@ -353,7 +353,7 @@ white rectangle around it, or in case of model based tracking there should be 3
 has a white cross inside (means a valid blob). You should check, that the rectangles/blobs with crosses are
 there through the full range of motions you plan to use.
 
-# Troubleshooting the tracking
+## Troubleshooting the tracking
 
 When there are any problems with tracking, always look at the **Camera View** first, to check
 if there aren't any interferences or other visible problems.
@@ -371,13 +371,13 @@ rid of the interference is to remove it physically.
 When such a solution is not possible, different devices have different means that might help you to achieve
 better tracking results.
 
-## Wiimote
+### Wiimote
 
 Unfortunately Wiimote doesn't allow any tweaking, as the whole image processing is done in the device
 itself. So the only way to deal with problems is to use the advice above and physically remove the interfering
 objects from sensor's field of view.
 
-## Web-cam and TrackIR
+### Web-cam and TrackIR
 
 Both web-cam and TrackIR share similar means of getting rid of sources of interference. The first of them
 is the threshold setup - when there are for example some unwanted reflections in camera's field of view,
@@ -405,7 +405,7 @@ of the IR filter might be non-trivial and you risk irreparable damage to the cam
 last resort (for example you might use ordinary visible light LEDs instead; also higher current might help
 to "burn through" the IR filter, but be careful not to burn the LEDs instead!).
 
-## Web-cam face tracker
+### Web-cam face tracker
 
 When face tracking is jumpy, first of all, make sure that the face is being recognized correctly and the
 recognition is stable.

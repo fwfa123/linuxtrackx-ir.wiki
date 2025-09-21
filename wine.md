@@ -1,6 +1,4 @@
-Linuxtrack - Wine
-
-# Linuxtrack X-IR - Wine Support
+# Wine Games Support
 
 To allow Windows programs running under Wine to use headtracking, Linuxtrack X-IR provides Linuxtrack-Wine installer.
 This installer provides necessary interfaces to channel headtracking data to both TrackIR enabled applications (both native like Condor Soaring, or via TIRViews.dll like MSFS series) and FreeTrack compatible applications.

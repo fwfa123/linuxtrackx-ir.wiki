@@ -1,6 +1,4 @@
-Axes setup
-
-# Tracking setup
+# Tracking Setup
 
 When you have the tracking device and model set up, then you can proceed to the tracking customization.
 

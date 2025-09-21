@@ -1,5 +1,3 @@
-Gaming Tab
-
 # Gaming Tab
 
 The Gaming tab provides comprehensive gaming platform integration for LinuxTrack X-IR, allowing you to set up head tracking for various gaming platforms including Steam Proton, Lutris, and custom Wine prefixes. This centralized interface manages all gaming-related functionality.
@@ -14,7 +12,7 @@ Before setting up Wine Bridge integration for any gaming platform, ensure these 
 
 **Status:** Shows "Installed" when TrackIR firmware is properly extracted and available.
 
-**Install/Repair Button:** Click this button to install or repair TrackIR firmware if it's missing or corrupted. This will launch the [TrackIR Firmware/Wine Integration Setup](extractor.htm "TrackIR Firmware/Wine Integration Setup") process.
+**Install/Repair Button:** Click this button to install or repair TrackIR firmware if it's missing or corrupted. This will launch the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") process.
 
 ### MFC42 Libraries
 
@@ -216,7 +214,7 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 
 For advanced users, the Gaming tab provides additional configuration options through the "Advanced..." dropdown. These options allow for custom Wine prefix management, manual installation paths, and debugging settings that can help resolve complex setup issues.
 
-For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor.htm "TrackIR Firmware/Wine Integration Setup") guide.
+For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide.
 
 ## Additional Images
 ![AntimicroX setup for gaming.](images/Antimicrox1.png)

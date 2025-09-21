@@ -1,45 +1,85 @@
-# LinuxTrack X-IR Help Documentation
+# GitHub Wiki Setup Instructions
 
-This directory contains the converted help documentation from HTML to Markdown format. The original HTML files were located in `src/qt_gui/help/` and have been converted to provide better readability and maintainability.
+This directory contains the prepared files for the LinuxTrack X-IR GitHub wiki at https://github.com/fwfa123/linuxtrackx-ir/wiki
 
-## Contents
+## Files Structure
 
-The following help files have been converted:
+The GitHub wiki has been structured according to the QHP file order:
 
-- **axes_setup.md** - Axis setup and configuration guide
-- **dev_setup.md** - Development setup and configuration
-- **extractor.md** - TrackIR Firmware/Wine Integration Setup
-- **gaming_tab.md** - Gaming platform integration (Steam, Lutris, Wine)
-- **hall_of_fame.md** - Hall of Fame and credits
-- **interface.md** - Main interface overview
-- **mickey.md** - Mickey mouse head tracking setup
-- **misc.md** - Miscellaneous settings and information
-- **model_setup.md** - Model setup and calibration
-- **news.md** - News and updates
-- **trackir_permissions.md** - TrackIR permissions setup
-- **welcome.md** - Welcome and introduction
-- **wine.md** - Wine configuration and setup
-- **xpl_setup.md** - X-Plane setup and configuration
+- `_Sidebar.md` - Navigation sidebar (matches QHP structure)
+- `Home.md` - Main page (using dev_setup.md content as requested)
+- `news.md` - What's new page
+- `hall_of_fame.md` - Hall of Fame page
+- `dev_setup.md` - Tracker Setup page
+- `trackir_permissions.md` - TrackIR Permissions page
+- `model_setup.md` - Model Setup page
+- `axes_setup.md` - Tracking Setup page
+- `extractor.md` - TrackIR firmware and Wine integration page
+- `gaming_tab.md` - Gaming Tab page
+- `xpl_setup.md` - XPlane plugin setup page
+- `interface.md` - Linuxtrack Interface page
+- `wine.md` - Wine games support page
+- `mickey.md` - Virtual mouse setup page
+- `misc.md` - System Information page
 
-## Images
+## Images Directory
 
-All images from the original HTML files have been preserved and are located in the `images/` subdirectory. The image references in the markdown files have been updated to point to the local image files.
+The `images/` directory contains all the images referenced in the wiki pages. These need to be uploaded to the GitHub wiki as well.
 
-## Conversion Details
+## Upload Instructions
 
-- **Conversion Date:** 2025-09-21
-- **Source:** HTML files from `src/qt_gui/help/`
-- **Converter:** Custom HTML to Markdown converter with image handling
-- **Format:** Markdown with embedded images and preserved formatting
+### Method 1: Using GitHub Web Interface
 
-## Usage
+1. Go to https://github.com/fwfa123/linuxtrackx-ir/wiki
+2. Click "New Page" for each file
+3. Copy the content from each .md file
+4. Use the filename as the page title (without .md extension)
+5. For images, use the "Attach files" button to upload images from the images/ directory
 
-These markdown files can be:
-- Viewed in any markdown viewer or editor
-- Used for documentation websites
-- Converted to other formats (PDF, HTML, etc.)
-- Maintained and updated more easily than HTML
+### Method 2: Using Git Clone (Recommended)
 
-## Original Files
+1. Clone the wiki repository:
+   ```bash
+   git clone https://github.com/fwfa123/linuxtrackx-ir.wiki.git
+   ```
 
-The original HTML files remain in `src/qt_gui/help/` and should be preserved for reference or if you need to reconvert them with different settings.
+2. Copy all files from this directory to the cloned wiki:
+   ```bash
+   cp -r /media/mario/Local_Git/git-repos/linuxtrackx-ir/docs/wiki/github_wiki/* /path/to/linuxtrackx-ir.wiki/
+   ```
+
+3. Commit and push:
+   ```bash
+   cd /path/to/linuxtrackx-ir.wiki
+   git add .
+   git commit -m "Initial wiki setup with complete documentation"
+   git push origin main
+   ```
+
+## Important Notes
+
+1. **Home Page**: The `Home.md` file is set as the main page and contains the Tracker Setup content as requested.
+
+2. **Sidebar**: The `_Sidebar.md` file provides navigation that matches the QHP structure exactly.
+
+3. **Image Paths**: All image references use relative paths (`images/filename.png`) which should work correctly in GitHub wiki.
+
+4. **Cross-References**: Internal links have been updated to use GitHub wiki format (page names without .md extension).
+
+5. **Replacement**: This new wiki is intended to replace the existing GitLab wiki at https://gitlab.com/fwfa123/linuxtrackx-ir/-/wikis/home
+
+## Verification
+
+After uploading, verify that:
+- All pages load correctly
+- Images display properly
+- Navigation works in the sidebar
+- Cross-references between pages work
+- The Home page displays the Tracker Setup content as the main entry point
+
+## Maintenance
+
+To update the wiki in the future:
+1. Make changes to the files in this directory
+2. Follow the upload instructions above
+3. The wiki will automatically update on GitHub

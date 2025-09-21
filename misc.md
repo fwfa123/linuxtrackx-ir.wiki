@@ -1,6 +1,4 @@
-System
-
-# LinuxTrack X-IR System Information
+# System Information
 
 This pane provides comprehensive system information and advanced troubleshooting options for LinuxTrack X-IR.
 
