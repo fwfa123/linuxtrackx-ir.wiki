@@ -142,6 +142,33 @@ The TrackIR permission installation process:
 
 Once properly installed, you won't see the permission setup dialog again, and your TrackIR device will work seamlessly with LinuxTrack X-IR.
 
+### Video_on Delay Timing
+
+The **Video_on Delay Timing** option allows you to configure a delay after the Video_on command is sent to the TrackIR device during initialization. This setting should be left at **Default** (0 microseconds) unless you are experiencing issues with TrackIR camera LEDs not turning on properly.
+
+**Important:** Only use the Manual delay setting if you are having specific LED issues where the green LEDs turn on but the red sensor LEDs do not activate, or if you see timeout errors in the logs.
+
+#### Default Mode
+
+In Default mode, no delay is applied after the Video_on command. This is the recommended setting for most users and should work correctly with the majority of TrackIR devices.
+
+![Video_on Delay Timing set to Default mode](images/device_setup_delay1.png)
+
+#### Manual Mode
+
+If you are experiencing timeout issues or LED activation problems (particularly with TrackIR 5 v2 devices), you can switch to Manual mode and set a custom delay value. The suggested value is **120000 microseconds** (120 milliseconds), which has been found to resolve timeout issues on some TrackIR 5 v2 devices.
+
+To use Manual mode:
+
+1. Select **Manual** from the Video_on Delay Timing dropdown
+2. A spinbox will appear allowing you to enter a delay value in microseconds
+3. Enter the delay value (120000 is suggested for TIR5V2 devices)
+4. The setting will be saved automatically when you save your configuration
+
+![Video_on Delay Timing set to Manual mode with 120000 microseconds](images/device_setup_delay2.png)
+
+**Note:** This setting applies to all TrackIR devices. If you only experience issues with a specific TrackIR model, you may need to adjust the delay value accordingly. Values can range from 0 to 500000 microseconds.
+
 [Now you can try to start the tracking to verify the device is set up correctly.](#starting-the-tracking-for-the-first-time)
 
 ## Gaming Platform Integration Setup
