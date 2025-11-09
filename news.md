@@ -2,6 +2,20 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR v0.99.27 - Build System Reliability & Cross-Distribution Compatibility
+
+### Build System & Compatibility
+
+Enhanced cross-distribution support with improved compatibility for Fedora 42, Debian 12, Arch Linux, and other distributions. Properly implemented minimal build philosophy where optional components gracefully disable instead of failing. Added full DESTDIR support for staging installations in packaging systems. Fixed compatibility issues with glibc 2.38+ functions.
+
+### Critical Bug Fixes
+
+Fixed 32-bit liblinuxtrack library build and installation issues for Wine bridge. Restored slave process spawning in client mode, fixing tracking data communication in Wine bridge. Resolved undefined symbol errors and library path lookup issues in X-Plane plugin. Fixed memory parsing and build components display in System Tab to show actual values.
+
+### User Experience Improvements
+
+Eliminated redundant password prompts in TrackIR permission dialog. Added comprehensive documentation for Qt5 tools PATH fixes across distributions. Improved error messages and installation verification throughout the application.
+
 ## LinuxTrack X-IR v0.99.26 - Comprehensive Help System Overhaul & AntiMicroX Integration (December 2024)
 
 ### Complete Help System Modernization
