@@ -100,105 +100,7 @@ The Testing section allows you to verify that Wine Bridge is working correctly w
 
 **Button:** "Run Tester" - Launches the selected game with the tester application to verify head tracking functionality.
 
-## Linuxtrack Server Section
-
-The Linuxtrack Server section controls the head tracking data output format and server status:
-
-### Output Format
-
-**Dropdown:** "Format" - Select the output format for head tracking data.
-
-**Available formats:**
-
-- **"uinput-abs (Antimicrox)"** - Absolute input format compatible with Antimicrox and similar tools
-
-- **"uinput-rel"** - Relative input format for mouse emulation
-
-- **"joystick"** - Joystick input format for games that support joystick head tracking
-
-- **"freetrack"** - FreeTrack protocol for compatible games
-
-### Device Information
-
-**Text Field:** "Device Name (Info Only)" - Shows the current device name (e.g., "tir1").
-
-**Purpose:** Displays the virtual device name that will be created for head tracking input.
-
-### Server Controls
-
-**Buttons:**
-
-- **"Start"** - Starts the Linuxtrack server to begin head tracking data output
-
-- **"Stop"** - Stops the Linuxtrack server
-
-- **"Pause"** - Temporarily pauses head tracking data output
-
-### Server Status
-
-**Status Message:** Shows the current server status (e.g., "Ready", "Running", "Paused", "Stopped").
-
-**Purpose:** Provides real-time feedback about the Linuxtrack server state.
-
-## Server Workflow Example
-
-Here's a comprehensive example workflow for setting up head tracking using the Linuxtrack server with various gaming scenarios:
-
-### Linuxtrack to AntiMicroX Integration
-
-LinuxTrack includes a powerful feature that allows you to use head tracking with games that don't natively support TrackIR by using AntiMicroX to translate head movements into keyboard, mouse, or joystick inputs.
-
-#### Prerequisites for AntiMicroX Integration
-
-**Install AntiMicroX:** Most Linux distributions include AntiMicroX in their software repositories. Install it using your package manager or visit [https://antimicrox.github.io/](https://antimicrox.github.io/ "https://antimicrox.github.io/") for more information.
-
-#### Configure Linuxtrack Server
-
-**Launch Linuxtrack GUI:** Start the Linuxtrack GUI application first.
-
-**Set Output Format:** In the Gaming Tab, set the Format to "uinput-abs (Antimicrox)" in the Linuxtrack Server section.
-
-**Start Server:** Click "Start" in the Linuxtrack Server section to begin joystick emulation mode.
-
-#### Configure AntiMicroX
-
-**Launch AntiMicroX:** Start AntiMicroX. You should see "LinuxTrack uinput-abs (Joystick 1)" appear in the device list.
-
-![AntiMicroX interface showing Linuxtrack detected as joystick with unconfigured axes](images/Antimicrox1.png)
-
-**Axis Mapping:** AntiMicroX will recognize the following Linuxtrack axes:
-
-- **Axis 1:** Yaw (left/right head movement)
-
-- **Axis 2:** Pitch (up/down head movement)
-
-- **Axis 3:** Roll (head tilt)
-
-- **Axis 4:** Move left/right
-
-- **Axis 5:** Move up/down
-
-- **Axis 6:** Move backwards/forwards
-
-#### Gaming Examples
-
-**Jane's Longbow 2 (PCEM):** Map Yaw and Pitch axes to number keypad keys (KP\_4/KP\_6 for yaw, KP\_8/KP\_2 for pitch). Adjust head movement speed in the game's ca.ini file.
-
-**MechWarrior 2 (DOSBox):** Map Pitch and Yaw axes to mouse movement for torso view and targeting reticle control.
-
-**Flight Simulators:** Map axes to joystick inputs for realistic flight control.
-
-#### AntiMicroX Configuration Tips
-
-**Dead Zone:** Set appropriate dead zones to prevent unwanted movement from small head motions.
-
-**Max Zone:** Adjust maximum zone to control the sensitivity of head movements.
-
-**Profiles:** Save different profiles for different games to quickly switch between configurations.
-
-![AntiMicroX axis configuration dialog showing YAW axis setup with dead zone and mapping options](images/Antimicrox2.png)
-
-**Axis Configuration:** Click on any axis to open the configuration dialog. Here you can set dead zones, maximum zones, and map the axis to keyboard keys, mouse movements, or other joystick inputs. The example shows YAW axis configuration with number keypad mapping (KP\_8/KP\_2 for up/down movement).
+For Linuxtrack Server (ltr_pipe) configuration and special output formats (uinput-abs, FlightGear, etc.), see the [Advanced Tab](advanced_tab) page.
 
 ## Troubleshooting
 
@@ -206,7 +108,7 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 
 **If Wine Bridge installation fails:** Check that Wine is properly installed and your gaming platform is correctly detected.
 
-**If testing fails:** Ensure the Linuxtrack server is running and the correct output format is selected.
+**If testing fails:** Ensure tracking is started (use the Tracking Window, or the Linuxtrack Server in the [Advanced Tab](advanced_tab) if using a special output format).
 
 **If games don't detect head tracking:** Verify that the game supports TrackIR or FreeTrack, and that Wine Bridge is properly installed for your platform.
 

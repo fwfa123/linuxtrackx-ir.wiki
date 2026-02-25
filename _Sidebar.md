@@ -9,6 +9,7 @@
 - [[Tracking Setup|axes_setup]]
 - [[TrackIR firmware and Wine integration|extractor]]
 - [[Gaming Tab|gaming_tab]]
+- [[Advanced Tab|advanced_tab]]
 - [[XPlane plugin setup|xpl_setup]]
 - [[Linuxtrack Interface|interface]]
 - [[Wine games support|wine]]
