@@ -22,7 +22,7 @@ Before setting up Wine Bridge integration for any gaming platform, ensure these 
 
 ## Gaming Platform Installation
 
-Once prerequisites are met, you can install Wine Bridge for your preferred gaming platform:
+Once prerequisites are met, you can install Wine Bridge for your preferred gaming platform. The three platform buttons (Steam, Lutris, Custom Prefix) are grouped under the **Install Wine Bridge** heading so you can choose your platform there.
 
 ### Steam (Proton)
 
@@ -48,31 +48,21 @@ Once prerequisites are met, you can install Wine Bridge for your preferred gamin
 
 **What it does:** Installs the X-Plane plugin directly to your X-Plane installation directory for native head tracking support without Wine.
 
-### Advanced Options
+## Wine Prefix Testing/Hotkeys Section
 
-**Dropdown:** "Advanced..." - Provides additional configuration options for advanced users.
+The Wine Prefix Testing/Hotkeys section allows you to verify that Wine Bridge is working correctly with your games and configure hotkey controls for head tracking:
 
-**Options include:**
-
-- Custom Wine prefix selection
-
-- Manual Wine Bridge installation paths
-
-- Advanced debugging options
-
-- Custom game detection settings
-
-## Testing Section
-
-The Testing section allows you to verify that Wine Bridge is working correctly with your games:
-
-### Tester Selection
+### Wine Executable Selection
 
 **Radio Buttons:**
 
-- **"Tester.exe (TrackIR)"** - Uses the TrackIR tester application (recommended for most games)
+- **"Tester(TrackIR)"** - Uses the TrackIR tester application (recommended for most games) to verify head tracking functionality
 
 - **"FT\_Tester (FreeTrack)"** - Uses the FreeTrack tester for games that support FreeTrack protocol
+
+- **"Controller(Hotkeys)"** - Launches the hotkey controller utility for configuring pause/resume and recenter keyboard shortcuts. This utility allows you to control head tracking without leaving your game or application.
+
+**Note:** The Controller utility is not a tester but rather a hotkey configuration tool. It enables you to pause/resume tracking and recenter the tracking position using configurable keyboard shortcuts while running Windows applications under Wine.
 
 ### Platform Selection
 
@@ -94,11 +84,11 @@ The Testing section allows you to verify that Wine Bridge is working correctly w
 
 **Purpose:** Helps you quickly find specific games in large libraries by typing part of the game name.
 
-### Game Selection and Testing
+### Game Selection and Execution
 
-**Dropdown:** "Game" - Select the specific game you want to test.
+**Dropdown:** "Game" - Select the specific game you want to test or run the controller utility with.
 
-**Button:** "Run Tester" - Launches the selected game with the tester application to verify head tracking functionality.
+**Button:** "Run Tester" - Launches the selected Wine executable (tester or controller) in the selected game's Wine prefix. For testers, this verifies head tracking functionality. For Controller, this launches the hotkey configuration utility.
 
 For Linuxtrack Server (ltr_pipe) configuration and special output formats (uinput-abs, FlightGear, etc.), see the [Advanced Tab](advanced_tab) page.
 
@@ -112,10 +102,10 @@ For Linuxtrack Server (ltr_pipe) configuration and special output formats (uinpu
 
 **If games don't detect head tracking:** Verify that the game supports TrackIR or FreeTrack, and that Wine Bridge is properly installed for your platform.
 
-## Advanced Configuration
+**If Controller hotkeys don't work:** Ensure Controller.exe is launched within the same Wine prefix as your game. The Controller utility only detects hotkeys within the prefix where it's running. Make sure tracking is started before using Controller hotkeys.
 
-For advanced users, the Gaming tab provides additional configuration options through the "Advanced..." dropdown. These options allow for custom Wine prefix management, manual installation paths, and debugging settings that can help resolve complex setup issues.
+## Further Configuration
 
-For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide.
+For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide. For Linuxtrack Server (ltr_pipe) and special output formats, see the [Advanced Tab](advanced_tab) page.
 
 
