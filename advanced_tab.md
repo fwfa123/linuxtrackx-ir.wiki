@@ -4,6 +4,8 @@
 
 The Advanced tab provides the Linuxtrack Server (ltr_pipe) controls for special output formats such as uinput-abs for AntiMicroX, FlightGear, IL-2 Shturmovik, and Silent Wings. Use this tab only when you need one of these specific output modes.
 
+![Advanced tab offering specialized servers for tracking output](images/Advanced%20tab.png)
+
 ## Linuxtrack Server Section
 
 The Linuxtrack Server section controls the head tracking data output format and server status:
