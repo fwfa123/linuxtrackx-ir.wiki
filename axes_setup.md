@@ -22,6 +22,8 @@ Make sure you have selected the desired profile. Controls in the Tracking setup 
 
 - **Common smoothing** slider allows you to set the amount of smoothing applied to all axes.
 
+- **Tracking rate (FPS)** sets how often head pose and the camera preview in the Tracking window are updated each second (30–120&nbsp;FPS; default 120). The value is saved per profile. Lower rates reduce CPU usage and how often games or clients receive pose updates; they do not change the camera hardware frame rate.
+
 - **Detailed axes setup** button opens a dialog allowing you to set all aspects of all the axes.
 
 - **Import profile** button imports all settings in the current profile from a file.

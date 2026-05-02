@@ -120,6 +120,8 @@ To optimize LinuxTrack X-IR performance:
 
 - Use legacy computation methods if experiencing issues with newer algorithms
 
+- Lower **Tracking rate (FPS)** on the Tracking setup tab if you want fewer pose/preview updates and less CPU use
+
 - Disable preview windows if you don't need them
 
 ## Log Files
