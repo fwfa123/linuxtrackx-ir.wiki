@@ -17,6 +17,7 @@ The GitHub wiki has been structured according to the QHP file order:
 - `extractor.md` - TrackIR firmware and Wine integration page
 - `gaming_tab.md` - Gaming Tab page
 - `advanced_tab.md` - Advanced Tab page (Linuxtrack Server / ltr_pipe)
+- `osc.md` - OSC (`osc_server`) page
 - `xpl_setup.md` - XPlane plugin setup page
 - `interface.md` - Linuxtrack Interface page
 - `wine.md` - Wine games support page
