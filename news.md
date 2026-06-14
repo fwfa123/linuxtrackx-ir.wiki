@@ -2,6 +2,18 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR v2.0.1 - Webcam, Face Tracking, and AppImage (2026)
+
+### Webcam and face tracking
+
+Fixed webcam driver loading in the AppImage when a native `/opt` install is also present. Fixed **Webcam Face Tracker** startup after the CMake migration (face-track mode now loads `libwc` correctly). Improved System tab hints for webcam/face-track setup.
+
+### AppImage
+
+v2.0.1 AppImage uses the **type2 runtime** (FUSE3-friendly; no host libfuse2 required). Extract-and-run works on distros such as Arch/CachyOS without FUSE2. Re-download the release asset if you obtained an earlier v2.0.1 build before the webcam/face-track fixes.
+
+See [Device Setup](dev_setup.md) for **`<camera> face tracker`** vs plain **Webcam**, and the **Face** model requirement.
+
 ## LinuxTrack X-IR v0.99.27 - Build System Reliability & Cross-Distribution Compatibility
 
 ### Build System & Compatibility

@@ -12,6 +12,8 @@ There are several available model types:
 
 - Face - provides 3 degrees of freedom
 
+When using **webcam face tracking**, you must select the **Face** model here **and** choose the **`<camera name> face tracker`** entry (not plain Webcam) in Device Setup.
+
 Model can be either active (using LEDs or other light emitting components) or passive (using reflectors), although this differentiation is necessary only when you use the TrackIR or SmartNav devices - depending on the model type the TrackIR/SmartNav turns its illumination IR LEDs on.
 
 If you intend to build a model on your own, look at the [FreeTrack project pages](http://www.free-track.net/english/ "FreeTrack project pages") - it contains the "model" creation hints, tutorials and more.

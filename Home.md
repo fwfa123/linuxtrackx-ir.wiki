@@ -288,6 +288,18 @@ Running state (in this state you are going to spend most of the time after all).
 
 ![Webcam setup](images/Webcam.png)
 
+Use this mode for **reflective clip / LED blob tracking** (TrackClip-style markers). For **OpenCV face tracking**, use the separate **`<camera name> face tracker`** device entry and the **Face** model — see [Web-cam Setup for face tracking](#web-cam-setup-for-face-tracking).
+
+### USB webcam access (Linux)
+
+Generic USB webcams require membership in the **video** group. LinuxTrack udev rules for TrackIR, PS3 Eye, and Mickey do **not** grant access to standard UVC cameras.
+
+```bash
+sudo usermod -a -G video $USER
+```
+
+Log out and back in, then press **Refresh** in Device Setup. On the **System** tab, confirm `libwc driver: loaded` and `User in video group: YES`.
+
 To configure a web-cam, first of all you have to set the **Pixel Format**.
 The preferred format is YUYV (native UVC web-cam format), but you can experiment and see
 which one works the best for you (just avoid the JPEG/MJPG formats as they aren't supported).
@@ -307,6 +319,15 @@ On Linux you can use the guvcview for this purpose.
 
 ![Facetracker setup](images/Facetracker.png)
 
+### Device and model (required)
+
+Face tracking is **not** the same as the plain **Webcam** device mode. Configure both:
+
+1. **Device Setup** → Tracking device: **`<your camera name> face tracker`** (not the plain webcam entry).
+2. **Model Setup** → Model Name: **Face** (3 DOF: yaw, pitch, forward/back).
+
+If the camera is missing from the list, plug it in, ensure you are in the **video** group (see [Web-cam Setup](#web-cam-setup)), press **Refresh**, and check the **System** tab (`libwc driver: loaded`, `Facetracker support: YES`).
+
 To configure a web-cam, first of all you have to set the **Pixel Format**.
 The preferred format is YUYV (native UVC web-cam format), but you can experiment and see
 which one works the best for you (just avoid the JPEG/MJPG formats as they aren't supported).
@@ -317,13 +338,13 @@ experiment with different resolutions and frame rates.
 
 The last thing to set before the first test is the path to the cascade used to track the face.
 OpenCV Haar and LBP cascades are supported.
-If the default cascade doesn't suit you, just browse to the cascade of your choice. On Linux you can
-find them in the following paths:
+If the default cascade doesn't suit you, just browse to the cascade of your choice. The GUI normally sets the bundled default **`haarcascade_frontalface_alt2.xml`** automatically. Other locations on Linux:
 
-- Mac: just press **Open** button and choose- Linux: **/opt/linuxtrack-X.X.X/share/OpenCV** (if you use universal package)
-  - Linux: **/usr/share/doc/opencv** (your distro's package)
-  - Linux: **/usr/share/doc/opencv-doc** (your distro's package)
-  - **http://alereimondo.no-ip.org/OpenCV/34**
+- **AppImage**: `usr/share/linuxtrack/haarcascade_frontalface_alt2.xml` inside the AppImage mount
+- **Native install**: `/opt/linuxtrack/share/linuxtrack/haarcascade_frontalface_alt2.xml`
+- Mac: press **Open** and choose a cascade file
+- **/usr/share/doc/opencv** or **/usr/share/doc/opencv-doc** (distro OpenCV packages)
+- **http://alereimondo.no-ip.org/OpenCV/34**
 
 You should choose a frontal face detection cascade. If you are short on CPU power, try the LBP cascade
 **lbpcascade\_frontalface.xml** - it consumes much less CPU, but the tracking is said to be a bit
@@ -406,6 +427,8 @@ last resort (for example you might use ordinary visible light LEDs instead; also
 to "burn through" the IR filter, but be careful not to burn the LEDs instead!).
 
 ### Web-cam face tracker
+
+When face tracking does not start at all, check **Device Setup** (face tracker device, not plain Webcam), **Model Setup** (Face model), and the **Cascade** path. See `/tmp/linuxtrack*.log` for messages such as `Loading library 'libwc' (face-track mode)`, `Webcam initialized OK!`, or errors like `Cascade path not specified!` / `Couldn't initialize facetracking!`.
 
 When face tracking is jumpy, first of all, make sure that the face is being recognized correctly and the
 recognition is stable.
