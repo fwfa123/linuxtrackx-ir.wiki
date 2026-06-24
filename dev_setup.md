@@ -142,9 +142,19 @@ The TrackIR permission installation process:
 
 Once properly installed, you won't see the permission setup dialog again, and your TrackIR device will work seamlessly with LinuxTrack X-IR.
 
+### TrackIR troubleshooting on the System tab
+
+Several TrackIR-specific troubleshooting controls live on the **System** tab under **Troubleshooting options**, not on Device Setup. See the [System tab help](misc.md) for the full list. Two settings are especially relevant during TrackIR setup:
+
+- **Do usbreset before start tracking** — try this if the camera stays dark after Start or the log floods with **"Data receive request timed out"** (GitLab issue #51, common on TrackIR 5 v2). Off by default; check to enable.
+
+- **Video_on Delay Timing** — try Manual mode if camera LEDs fail to activate properly (documented below with screenshots).
+
+<a name="Video_on_Delay"></a>
+
 ### Video_on Delay Timing
 
-The **Video_on Delay Timing** option allows you to configure a delay after the Video_on command is sent to the TrackIR device during initialization. This setting should be left at **Default** (0 microseconds) unless you are experiencing issues with TrackIR camera LEDs not turning on properly.
+The **Video_on Delay Timing** option on the **System** tab under **Troubleshooting options** allows you to configure a delay after the Video_on command is sent to the TrackIR device during initialization. Although the control is on the System tab, it is documented here in the TrackIR setup flow. This setting should be left at **Default** (0 microseconds) unless you are experiencing issues with TrackIR camera LEDs not turning on properly.
 
 **Important:** Only use the Manual delay setting if you are having specific LED issues where the green LEDs turn on but the red sensor LEDs do not activate, or if you see timeout errors in the logs.
 
@@ -152,7 +162,7 @@ The **Video_on Delay Timing** option allows you to configure a delay after the V
 
 In Default mode, no delay is applied after the Video_on command. This is the recommended setting for most users and should work correctly with the majority of TrackIR devices.
 
-![Video_on Delay Timing set to Default mode](images/device_setup_delay1.png)
+![System tab, Troubleshooting options: Video_on Delay Timing set to Default mode](images/device_setup_delay1.png)
 
 #### Manual Mode
 
@@ -160,12 +170,13 @@ If you are experiencing timeout issues or LED activation problems (particularly 
 
 To use Manual mode:
 
-1. Select **Manual** from the Video_on Delay Timing dropdown
-2. A spinbox will appear allowing you to enter a delay value in microseconds
-3. Enter the delay value (120000 is suggested for TIR5V2 devices)
-4. The setting will be saved automatically when you save your configuration
+1. Open the **System** tab and locate **Troubleshooting options**
+2. Select **Manual** from the Video_on Delay Timing dropdown
+3. A spinbox will appear allowing you to enter a delay value in microseconds
+4. Enter the delay value (120000 is suggested for TIR5V2 devices)
+5. The setting will be saved automatically when you save your configuration
 
-![Video_on Delay Timing set to Manual mode with 120000 microseconds](images/device_setup_delay2.png)
+![System tab, Troubleshooting options: Video_on Delay Timing set to Manual mode with 120000 microseconds](images/device_setup_delay2.png)
 
 **Note:** This setting applies to all TrackIR devices. If you only experience issues with a specific TrackIR model, you may need to adjust the delay value accordingly. Values can range from 0 to 500000 microseconds.
 
