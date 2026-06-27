@@ -24,6 +24,10 @@ Make sure you have selected the desired profile. Controls in the Tracking setup 
 
 - **Tracking rate (FPS)** sets how often head pose and the camera preview in the Tracking window are updated each second (30–120&nbsp;FPS; default 120). The value is saved per profile. Lower rates reduce CPU usage and how often games or clients receive pose updates; they do not change the camera hardware frame rate.
 
+- **Restore axis defaults** resets all axis settings on the current profile from your **saved axis baseline** (factory values until you use **Save as axis defaults**). Editing the Default profile or any profile autosaves to that profile only; it does not update the baseline unless you save it. Tracking rate is not changed.
+
+- **Save as axis defaults** stores the current profile's axis settings as the rollback baseline used by **Restore axis defaults**. This is separate from the **Default** profile used when new games are detected.
+
 - **Detailed axes setup** button opens a dialog allowing you to set all aspects of all the axes.
 
 - **Import profile** button imports all settings in the current profile from a file.
@@ -40,7 +44,7 @@ When **Detailed axes setup** button is pressed, new dialog pops up allowing you 
 
 ![Detailed axis setup.](images/DetAxis.png)
 
-On the left side you can see a visualization of the current axis and its setup. For both halves of an axis you can set an in-game limit of an axis and the curvature (nonlinearity) of the axis. There is a **Symmetrical** check-box that allows you to unchain those halves and set each one separately.
+On the left side of each axis panel you can see a visualization of the current axis and its setup. For both halves of an axis you can set an in-game limit of an axis and the curvature (nonlinearity) of the axis. There is a **Symmetrical** check-box that allows you to unchain those halves and set each one separately.
 
 You can also set the axis sensitivity, dead-zone and the amount of additional filtration.
 
@@ -48,6 +52,6 @@ The higher the sensitivity is, the smaller head movement will be necessary for t
 
 Dead-zone allows you to specify size of the region around the center position, where the output is ignored.
 
+At the top of the dialog, the **Pose maps** section shows live head position on three maps (Look, Lean, Raise/Roll). Each map uses a dark plot with a center crosshair, teal guide rings, and a **red dead-zone region** at the middle. The red area matches the per-axis dead-zone sliders for that map's axes and updates immediately when you change them; the teal rings subdivide the remaining range from the dead-zone edge to the axis limit (decorative only). The Look map also shows diagonal spokes. A green dot shows the current measured or filtered position (selectable from the drop-down).
+
 Smoothing slider can be used to give the particular axis additional amount of smoothing.
-
-

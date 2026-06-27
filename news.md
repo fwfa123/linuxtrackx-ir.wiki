@@ -2,6 +2,16 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR v2.1.0 - Tracking Setup and Detailed Axes (2026)
+
+### Detailed Axes Setup
+
+Redesigned dialog with live **Pose maps** (Look, Lean, Raise/Roll), mapper-style guide rings, live dead-zone overlay, and a resizable axis response graph with coordinate grid and pan tuning. See [Tracking Setup](axes_setup.md).
+
+### Tracking Setup
+
+New **Restore axis defaults** and **Save as axis defaults** buttons use a separate axis baseline (distinct from the Default profile for new games).
+
 ## System tab troubleshooting (2026)
 
 - **Video_on Delay Timing** and **Do usbreset before start tracking** moved to the **System** tab under **Troubleshooting options** (no longer on Device Setup).
