@@ -90,7 +90,7 @@ The Wine Prefix Testing/Hotkeys section allows you to verify that Wine Bridge is
 
 **Button:** "Run Tester" - Launches the selected Wine executable (tester or controller) in the selected game's Wine prefix. For testers, this verifies head tracking functionality. For Controller, this launches the hotkey configuration utility.
 
-For Linuxtrack Server (ltr_pipe) configuration and special output formats (uinput-abs, FlightGear, etc.), see the [Advanced Tab](advanced_tab) page.
+For Linuxtrack Server (ltr_pipe) configuration, OpenTrack/FreeTrack UDP (ltr_udp), and other special output formats, see the [Advanced Tab](advanced_tab) page.
 
 ## Troubleshooting
 
@@ -106,6 +106,6 @@ For Linuxtrack Server (ltr_pipe) configuration and special output formats (uinpu
 
 ## Further Configuration
 
-For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide. For Linuxtrack Server (ltr_pipe) and special output formats, see the [Advanced Tab](advanced_tab) page.
+For detailed information about TrackIR firmware extraction and Wine integration, see the [TrackIR Firmware/Wine Integration Setup](extractor "TrackIR Firmware/Wine Integration Setup") guide. For Linuxtrack Server (ltr_pipe), OpenTrack UDP (ltr_udp), and special output formats, see the [Advanced Tab](advanced_tab) page.
 
 

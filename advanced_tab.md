@@ -2,9 +2,9 @@
 
 **This tab is for special uses of Linuxtrack.** Most users should use the **Tracking Window** for starting Linuxtrack. Use the Start/Stop buttons in the Tracking Window to run head tracking for normal use.
 
-The Advanced tab provides the Linuxtrack Server (ltr_pipe) controls for special output formats such as uinput-abs for AntiMicroX, FlightGear, IL-2 Shturmovik, and Silent Wings. Use this tab only when you need one of these specific output modes.
+The Advanced tab provides the Linuxtrack Server (`ltr_pipe`) controls for special output formats such as uinput-abs for AntiMicroX, FlightGear, IL-2 Shturmovik, and Silent Wings. It also provides the **OpenTrack / FreeTrack UDP** section (`ltr_udp`) for games that speak the OpenTrack UDP protocol (for example X4 Foundations). Use this tab when you need one of these specific output modes.
 
-![Advanced tab offering specialized servers for tracking output](images/Advanced%20tab.png)
+![Advanced tab with Linuxtrack Server and OpenTrack / FreeTrack UDP controls](images/Advanced%20tab.png)
 
 ## Linuxtrack Server Section
 
@@ -41,6 +41,29 @@ The Linuxtrack Server section controls the head tracking data output format and 
 **Status Message:** Shows the current server status (e.g., "Ready", "Running", "Paused", "Stopped").
 
 **Purpose:** Provides real-time feedback about the Linuxtrack server state.
+
+## OpenTrack / FreeTrack UDP
+
+The **OpenTrack / FreeTrack UDP** section runs `ltr_udp`, which sends head-tracking pose data over UDP in an OpenTrack-compatible or FreeTrack-compatible packet format.
+
+**Typical use:** native Linux games that wait for an OpenTrack UDP connection (default destination `127.0.0.1:4242`), such as X4 Foundations with head tracking enabled.
+
+### Protocol and destination
+
+- **Protocol:** OpenTrack (six little-endian doubles: X, Y, Z, Yaw, Pitch, Roll) or FreeTrack
+- **IP Address:** destination IPv4 address (default `127.0.0.1`)
+- **Port:** destination UDP port (default `4242`)
+
+Translation values are sent in centimeters for OpenTrack packets. Rotation values are degrees. Prefer localhost unless you intentionally stream pose data to another machine on your network.
+
+### UDP controls
+
+- **Start** — starts `ltr_udp` (enabled only when tracking is already running)
+- **Stop** — stops `ltr_udp`
+
+Status text shows whether packets are being sent (for example `Sending OpenTrack data to 127.0.0.1:4242`) or `Stopped`.
+
+You can also run the same tool from a terminal: `ltr_udp --ip=127.0.0.1 --port=4242`. See `man ltr_udp` after install.
 
 ## Server Workflow Example
 
@@ -102,5 +125,9 @@ LinuxTrack includes a powerful feature that allows you to use head tracking with
 **If the Linuxtrack server fails to start:** Ensure tracking is working in the Tracking Window first. The server uses the same tracking pipeline.
 
 **If the correct output format is not selected:** Choose the format before clicking Start. Format cannot be changed while the server is running.
+
+**If OpenTrack / FreeTrack UDP Start is disabled:** Start tracking in the Tracking Window first. `ltr_udp` requires an active tracker.
+
+**If a game does not receive OpenTrack data:** Confirm the destination is `127.0.0.1:4242` (or the IP/port the game expects), that status shows sending, and that no other local listener is bound exclusively to that port while the game needs it.
 
 For Wine Bridge, prerequisites, and game integration, see the [Gaming Tab](gaming_tab) and [TrackIR Firmware/Wine Integration Setup](extractor) guide.
