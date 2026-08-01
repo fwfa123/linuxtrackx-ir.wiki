@@ -2,6 +2,14 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR — OpenTrack / FreeTrack UDP Bridge (2026)
+
+### ltr_udp
+
+New `ltr_udp` tool and Advanced-tab controls send head tracking over UDP in OpenTrack or FreeTrack format (default `127.0.0.1:4242`). Useful for games such as X4 Foundations that wait for an OpenTrack connection. See [Advanced Tab](advanced_tab).
+
+**Credits:** Thanks to **Mike Becker** ([uap-universe](https://gitlab.com/uap-universe)) for contributing the OpenTrack / FreeTrack UDP integration (GitLab #62 / !12), based on **StarTuz**'s [linuxtrack-Qt6-Wayland](https://github.com/StarTuz/linuxtrack-Qt6-Wayland) `ltr_udp` work.
+
 ## LinuxTrack X-IR v2.1.0 - Tracking Setup and Detailed Axes (2026)
 
 ### Detailed Axes Setup

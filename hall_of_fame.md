@@ -1,5 +1,15 @@
 # Hall Of Fame
 
+## Contributors
+
+**Mike Becker** (uap-universe, GitLab)
+Thanks for contributing the OpenTrack / FreeTrack UDP bridge (`ltr_udp`)
+and Advanced-tab integration (GitLab #62 / !12).
+
+**StarTuz** (GitHub)
+Thanks for the original `ltr_udp` OpenTrack UDP implementation in
+linuxtrack-Qt6-Wayland that this feature builds on.
+
 **tulth** (x-plane.org forum)
 Thanks for your help.. If it wasn't for you, I wouldn't even try to
 support TrackIR.

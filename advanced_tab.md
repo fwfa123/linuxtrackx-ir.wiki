@@ -65,6 +65,8 @@ Status text shows whether packets are being sent (for example `Sending OpenTrack
 
 You can also run the same tool from a terminal: `ltr_udp --ip=127.0.0.1 --port=4242`. See `man ltr_udp` after install.
 
+**Credits:** Thanks to **Mike Becker** ([uap-universe](https://gitlab.com/uap-universe)) for contributing this feature (GitLab #62 / !12), based on **StarTuz**'s [linuxtrack-Qt6-Wayland](https://github.com/StarTuz/linuxtrack-Qt6-Wayland) `ltr_udp` implementation.
+
 ## Server Workflow Example
 
 ### Linuxtrack to AntiMicroX Integration
