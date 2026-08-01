@@ -360,6 +360,24 @@ There you can start, pause and stop the tracking and there is a button to recent
 (needed when your view is off while looking to the center of the screen).
 It also contains the frame counter and FPS indication towards the bottom left corner of the window.
 
+## Global Hotkeys (keyboard or controller)
+
+![Tracking window with Global Hotkeys bound to controller buttons](images/TrackingHotkeys.png)
+
+Under **Global Hotkeys** you can assign **Pause/Resume** and **Recenter**.
+These bindings accept a keyboard key or a joystick/HOTAS button and work system-wide
+(including while a Wine/Proton game has focus). Prefer a spare controller button so the game can
+still see the same stick for flight controls.
+
+![Set HotKey dialog prompting for a key or controller button](images/HotkeyAssign.png)
+
+Click **Assign** next to a hotkey, then press a key or controller button in the
+**Set HotKey** dialog. Use **Clear** to remove bindings.
+Controller labels use a short name (for example `PS4 A`); hover the label for the full
+device name. Bindings are kept if the controller is unplugged and become active again when it is
+reconnected. Your user account typically needs membership in the `input` group to read
+controller devices (then log out and back in if you just added yourself to the group).
+
 There are two panes in this window, the first pane being the **Camera View**.
 This pane allows you to troubleshoot the tracking - it shows exactly what the camera sees,
 so it can show you for example any interfering light sources, unwanted reflections and so on.

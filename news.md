@@ -2,19 +2,23 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
-## LinuxTrack X-IR — OpenTrack / FreeTrack UDP Bridge (2026)
+## LinuxTrack X-IR v2.2.0 - OpenTrack UDP and Controller Hotkeys (2026)
 
-### ltr_udp
+### OpenTrack / FreeTrack UDP Bridge
 
 New `ltr_udp` tool and Advanced-tab controls send head tracking over UDP in OpenTrack or FreeTrack format (default `127.0.0.1:4242`). Useful for games such as X4 Foundations that wait for an OpenTrack connection. See [Advanced Tab](advanced_tab).
 
 **Credits:** Thanks to **Mike Becker** ([uap-universe](https://gitlab.com/uap-universe)) for contributing the OpenTrack / FreeTrack UDP integration (GitLab #62 / !12), based on **StarTuz**'s [linuxtrack-Qt6-Wayland](https://github.com/StarTuz/linuxtrack-Qt6-Wayland) `ltr_udp` work.
 
+### Controller / HOTAS Global Hotkeys
+
+Pause/Resume and Recenter in the **Tracking window** can be bound to a keyboard key or a joystick/HOTAS button via host evdev (no AntimicroX). Labels use short names (for example `PS4 A`); hover for the full device name. Bindings stay saved if the controller is unplugged and become active again when it is reconnected. Your user typically needs membership in the `input` group. See [Starting the tracking](dev_setup#starting-the-tracking-for-the-first-time) and the [Gaming Tab](gaming_tab) notes.
+
 ## LinuxTrack X-IR v2.1.0 - Tracking Setup and Detailed Axes (2026)
 
 ### Detailed Axes Setup
 
-Redesigned dialog with live **Pose maps** (Look, Lean, Raise/Roll), mapper-style guide rings, live dead-zone overlay, and a resizable axis response graph with coordinate grid and pan tuning. See [Tracking Setup](axes_setup.md).
+Redesigned dialog with live **Pose maps** (Look, Lean, Raise/Roll), mapper-style guide rings, live dead-zone overlay, and a resizable axis response graph with coordinate grid and pan tuning.
 
 ### Tracking Setup
 
@@ -24,7 +28,7 @@ New **Restore axis defaults** and **Save as axis defaults** buttons use a separa
 
 - **Video_on Delay Timing** and **Do usbreset before start tracking** moved to the **System** tab under **Troubleshooting options** (no longer on Device Setup).
 - **Do usbreset before start tracking** is opt-in (unchecked by default) for TrackIR units that stay dark after Start or log repeated **"Data receive request timed out"** messages (GitLab issue #51, especially TrackIR 5 v2).
-- In-app help and wiki screenshots updated. See [System Information](misc.md) and [Tracker Setup](dev_setup.md).
+- In-app help and wiki screenshots updated. See [System Information](System.md) and [Tracker Setup](dev_setup.md).
 
 ## LinuxTrack X-IR v2.0.1 - Webcam, Face Tracking, and AppImage (2026)
 
@@ -36,11 +40,21 @@ Fixed webcam driver loading in the AppImage when a native `/opt` install is also
 
 v2.0.1 AppImage uses the **type2 runtime** (FUSE3-friendly; no host libfuse2 required). Extract-and-run works on distros such as Arch/CachyOS without FUSE2. Re-download the release asset if you obtained an earlier v2.0.1 build before the webcam/face-track fixes.
 
-See [Device Setup](dev_setup.md) for **`<camera> face tracker`** vs plain **Webcam**, and the **Face** model requirement.
+See [Device Setup](Device-Setup.md) for **`<camera> face tracker`** vs plain **Webcam**, and the **Face** model requirement.
 
-## LinuxTrack X-IR v0.99.27 - Build System Reliability & Cross-Distribution Compatibility
+## LinuxTrack X-IR v2.0.0 - Native Wine bridge
 
-### Build System & Compatibility
+### Major release
+
+Version 2.0.0 marks a new architecture: native Wine bridge (MinGW PE payloads), Qt6 with CMake, and MinGW-w64 at build time. Wine prefixes (32-bit or 64-bit) are installed via native file copy (no NSIS installer). This is a major step beyond the 0.99.x line and reflects a different approach to building and deploying the Wine bridge on Linux.
+
+### AppImage + Flatpak
+
+The AppImage GUI now detects Flatpak Steam and Lutris reliably: host `flatpak` is invoked with a sanitized environment (AppImage `LD_LIBRARY_PATH` no longer breaks the CLI), and standard `~/.var/app/...` data paths are checked before requiring `flatpak list`. Ported from the main-branch 1.0.2 fix (GitLab #56).
+
+## LinuxTrack X-IR v0.99.27 - Build System Reliability &amp; Cross-Distribution Compatibility
+
+### Build System &amp; Compatibility
 
 Enhanced cross-distribution support with improved compatibility for Fedora 42, Debian 12, Arch Linux, and other distributions. Properly implemented minimal build philosophy where optional components gracefully disable instead of failing. Added full DESTDIR support for staging installations in packaging systems. Fixed compatibility issues with glibc 2.38+ functions.
 
@@ -52,7 +66,7 @@ Fixed 32-bit liblinuxtrack library build and installation issues for Wine bridge
 
 Eliminated redundant password prompts in TrackIR permission dialog. Added comprehensive documentation for Qt5 tools PATH fixes across distributions. Improved error messages and installation verification throughout the application.
 
-## LinuxTrack X-IR v0.99.26 - Comprehensive Help System Overhaul & AntiMicroX Integration (December 2024)
+## LinuxTrack X-IR v0.99.26 - Comprehensive Help System Overhaul &amp; AntiMicroX Integration (December 2024)
 
 ### Complete Help System Modernization
 
@@ -82,15 +96,15 @@ Fixed image alignment and text flow issues throughout the help system. All image
 
 Enhanced help navigation with improved cross-references between related topics, making it easier for users to find relevant information and follow complete setup workflows.
 
-## LinuxTrack X-IR v0.99.25 - Arch Linux Wine32 Alternative Sources & Enhanced Wine Integration (September 2025)
+## LinuxTrack X-IR v0.99.25 - Arch Linux Wine32 Alternative Sources &amp; Enhanced Wine Integration (September 2025)
 
 ### Alternative MFC42.dll Sources for Arch Linux
 
-Added VS6SP6.EXE and VC6RedistSetup\_deu.exe as alternative download sources for users on Arch Linux without wine32. The system automatically selects the appropriate extraction method (cabextract vs Wine installer) and verifies downloads with SHA256 checksums for security.
+Added VS6SP6.EXE and VC6RedistSetup_deu.exe as alternative download sources for users on Arch Linux without wine32. The system automatically selects the appropriate extraction method (cabextract vs Wine installer) and verifies downloads with SHA256 checksums for security.
 
 ### Enhanced Wine Integration
 
-Fixed critical Lutris Wine path resolution issues and improved Wine version detection. The system now properly handles absolute vs relative Wine paths and supports various Wine runner patterns including lutris-GE-Proton8-15-x86\_64 and wine-ge-8-26-x86\_64.
+Fixed critical Lutris Wine path resolution issues and improved Wine version detection. The system now properly handles absolute vs relative Wine paths and supports various Wine runner patterns including lutris-GE-Proton8-15-x86_64 and wine-ge-8-26-x86_64.
 
 ### Automatic Installation Process
 
@@ -104,7 +118,7 @@ Cleaned up Wine bridge application titles by removing version numbers, providing
 
 Fixed missing mfc42.dll symlink creation in winebridge installer and resolved Wine path doubling issues in Lutris integration. Improved NPTest architecture identification and library loading issues.
 
-## LinuxTrack X-IR v0.99.24 - Cross-Distribution Compatibility & Wine Bridge Improvements (2025)
+## LinuxTrack X-IR v0.99.24 - Cross-Distribution Compatibility &amp; Wine Bridge Improvements (2025)
 
 ### Complete Cross-Distribution Support
 
@@ -130,7 +144,7 @@ Resolved critical Debian build issues caused by global -m32 compilation flags. F
 
 ### AppImage Builder v2
 
-New modular, configuration-driven pipeline under `scripts/appimage/v2/` with build → bundle → wine\_bridge → optimize → validate → package workflow. Self-contained Qt with bundled libraries and explicit `QT_SQL_DRIVER_PATH` ensures Help system works without host Qt dependencies.
+New modular, configuration-driven pipeline under `scripts/appimage/v2/` with build → bundle → wine_bridge → optimize → validate → package workflow. Self-contained Qt with bundled libraries and explicit `QT_SQL_DRIVER_PATH` ensures Help system works without host Qt dependencies.
 
 ### Validation System
 
@@ -140,7 +154,7 @@ Added comprehensive validation step with ldd audit, Qt plugin checks, and rpath 
 
 Fixed Help System issues by bundling missing SQLite driver inside AppImage, ensuring QtHelp loads correctly across different Linux distributions.
 
-## LinuxTrack X-IR v0.99.22 - Gaming Platform Integration & Automatic Tracking (2025)
+## LinuxTrack X-IR v0.99.22 - Gaming Platform Integration &amp; Automatic Tracking (2025)
 
 ### Complete Gaming Platform Integration
 
@@ -181,45 +195,37 @@ Enabled modern security features by default including Position Independent Execu
 ### SDK overhaul
 
 The SDK was overhauled to make it more programmer friendly; Linuxtrack GUI now contains SDK documentation and also two example programs are provided to make Linuxtrack's deployment easier. Another change is addition of "advanced" interface, allowing you to use Linuxtrack as a data source for your own "computer vision" applications.
-
 ### Model visualization
 
 Each model type has its own distinct signature picture now, that should prevent problems caused by a wrong model selection.
-
 ## Linuxtrack 0.99.8 (Original)
 
 ### SmartNav3 support
 
 SmartNav3 support was added; it is still in an early phase, but it should be stable.
-
 ## Linuxtrack 0.99.6 (Original)
 
 ### FreeTrack Client for Wine
 
 FreeTrack client was added to Wine bridge, allowing games using this interface to utilize Linuxtrack.
-
 ## Linuxtrack 0.99.3 (Original)
 
 ### Versioning change
 
 I decided to change the versioning scheme - instead of 1.0 beta3 to 0.99.3. Hopefully it will make
 packaging a little bit easier.
-
 ### New Mac OS X package
 
 After a long pause, caused by deep changes throughout the code and followed by a sudden departure
 of my good old Mac Mini, I've created new Mac OS X package.
-
 Please note, that I had to discontinue
 support for Mac OS X 10.4 Tiger and 10.5 Leopard, along with Power PC platform - the new packages will
 be targeted towards Mac OS X 10.6 Snow Leopard and up.
-
 ### Improved 3D preview
 
 The 3D preview model has been reworked - the cockpit should look much better now and also the
 sky sphere should add a bit to the impression. Also the new visualization is much less resource
 hungry and should run well on low power devices (Atom powered netbooks, ...).
-
 ### X-Plane plug-in cooperates with Pilot View
 
 X-Plane plug-in now cooperates with Sandy Barbour's Pilot View plug-in. Please reinstall the X-Plane
@@ -232,7 +238,6 @@ Please note, that you need Pilot View 1.70 to have this feature available.
 
 When using three point models, you can tweak them to minimize the unwanted viewpoint movement when
 panning.
-
 ### Wine bridge fix
 
 Fixed problems in the Wine bridge that prevented Condor soaring simulator and Falcon AF
