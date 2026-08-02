@@ -4,7 +4,7 @@ Gaming Tab
 
 The Gaming tab provides comprehensive gaming platform integration for LinuxTrack X-IR, allowing you to set up head tracking for various gaming platforms including Steam Proton, Lutris, and custom Wine prefixes. This centralized interface manages all gaming-related functionality.
 
-| ![Gaming tab interface showing prerequisites, testing, and server configuration](images/gaming_tab.png) |
+| ![Gaming tab showing prerequisites, Wine Bridge installers, X-Plane plugin, and Wine prefix testing](images/gaming_tab.png) |
 
 ## Prerequisites Section
 
@@ -46,7 +46,7 @@ What it does: Allows you to browse and select a custom Wine prefix directory whe
 
 ### X-Plane Plugin
 
-Button: "Install Xplane plugin..." - Installs the X-Plane plugin for native Linux support.
+Button: "Install X-Plane plugin..." - Installs the X-Plane plugin for native Linux support.
 
 What it does: Installs the X-Plane plugin directly to your X-Plane installation directory for native head tracking support without Wine.
 

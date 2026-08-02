@@ -146,7 +146,7 @@ Once properly installed, you won't see the permission setup dialog again, and yo
 
 ## Gaming Platform Integration Setup
 
-![Gaming tab interface showing prerequisites, testing, and server configuration](images/gaming_tab.png)
+![Gaming tab showing prerequisites, Wine Bridge installers, X-Plane plugin, and Wine prefix testing](images/gaming_tab.png)
 
 LinuxTrack X-IR v0.99.22+ includes comprehensive gaming platform integration for seamless Wine Bridge installation across different gaming platforms. The new Gaming tab provides centralized access to all gaming-related functionality.
 

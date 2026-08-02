@@ -132,14 +132,14 @@ Once properly installed, you won't see the permission setup dialog again, and yo
 
 ## TrackIR troubleshooting on the System tab
 
-Several TrackIR-specific troubleshooting controls live on the System tab under Troubleshooting options, not on Device Setup. See the System tab help for the full list. Two settings are especially relevant during TrackIR setup:
+Several TrackIR-specific troubleshooting controls live on the System tab under Troubleshooting, not on Device Setup. See the System tab help for the full list. Two settings are especially relevant during TrackIR setup:
 
 Do usbreset before start tracking — try this if the camera stays dark after Start or the log floods with "Data receive request timed out" (GitLab issue #51, common on TrackIR 5 v2). Off by default; check to enable.
 Video_on Delay Timing — try Manual mode if camera LEDs fail to activate properly (documented below with screenshots).
 
 ## Video_on Delay Timing
 
-The Video_on Delay Timing option on the System tab under Troubleshooting options allows you to configure a delay after the Video_on command is sent to the TrackIR device during initialization. Although the control is on the System tab, it is documented here in the TrackIR setup flow. This setting should be left at Default (0 microseconds) unless you are experiencing issues with TrackIR camera LEDs not turning on properly.
+The Video_on Delay Timing option on the System tab under Troubleshooting allows you to configure a delay after the Video_on command is sent to the TrackIR device during initialization. Although the control is on the System tab, it is documented here in the TrackIR setup flow. This setting should be left at Default (0 microseconds) unless you are experiencing issues with TrackIR camera LEDs not turning on properly.
 
 Important: Only use the Manual delay setting if you are having specific LED issues where the green LEDs turn on but the red sensor LEDs do not activate, or if you see timeout errors in the logs.
 
@@ -147,7 +147,7 @@ Important: Only use the Manual delay setting if you are having specific LED issu
 
 In Default mode, no delay is applied after the Video_on command. This is the recommended setting for most users and should work correctly with the majority of TrackIR devices.
 
-| ![System tab, Troubleshooting options: Video_on Delay Timing set to Default mode](images/device_setup_delay1.png) |
+| ![System tab, Troubleshooting: Video_on Delay Timing dropdown (Default / Manual)](images/device_setup_delay1.png) |
 
 ### Manual Mode
 
@@ -155,20 +155,20 @@ If you are experiencing timeout issues or LED activation problems (particularly 
 
 To use Manual mode:
 
-Open the System tab and locate Troubleshooting options
+Open the System tab and locate Troubleshooting
 Select Manual from the Video_on Delay Timing dropdown
 A spinbox will appear allowing you to enter a delay value in microseconds
 Enter the delay value (120000 is suggested for TIR5V2 devices)
 The setting will be saved automatically when you save your configuration
 
-| ![System tab, Troubleshooting options: Video_on Delay Timing set to Manual mode with 120000 microseconds](images/device_setup_delay2.png) |
+| ![System tab, Troubleshooting: Video_on Delay Timing set to Manual mode with 120000 microseconds](images/device_setup_delay2.png) |
 
 Note: This setting applies to all TrackIR devices. If you only experience issues with a specific TrackIR model, you may need to adjust the delay value accordingly. Values can range from 0 to 500000 microseconds.
 
 Now you can try to start the tracking to verify the device is set up correctly.
 # Gaming Platform Integration Setup
 
-| ![Gaming tab interface showing prerequisites, testing, and server configuration](images/gaming_tab.png) |
+| ![Gaming tab showing prerequisites, Wine Bridge installers, X-Plane plugin, and Wine prefix testing](images/gaming_tab.png) |
 
 LinuxTrack X-IR v0.99.22+ includes comprehensive gaming platform integration for seamless Wine Bridge installation across different gaming platforms. The new Gaming tab provides centralized access to all gaming-related functionality.
 

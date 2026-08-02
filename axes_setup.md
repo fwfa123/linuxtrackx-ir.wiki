@@ -34,7 +34,7 @@ All the controls have immediate effect on the tracking, so you can directly see 
 
 When Detailed axes setup button is pressed, new dialog pops up allowing you to set all aspects of all axes.
 
-| ![Detailed axis setup.](images/DetAxis.png) |
+| ![Sensitivity curves setup with pose maps and per-axis S-curve controls.](images/DetAxis.png) |
 
 On the left side of each axis panel you can see a visualization of the current axis and its setup. For both halves of an axis you can set an in-game limit of an axis and the curvature (nonlinearity) of the axis. There is a Symmetrical check-box that allows you to unchain those halves and set each one separately.
 
