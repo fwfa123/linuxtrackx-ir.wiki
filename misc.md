@@ -32,10 +32,11 @@ Choose how the LinuxTrack GUI looks. Built-in options:
 
 - System (native): Desktop/platform widget style with no stylesheet (default for new installs)
 - Default: Sparse Fusion theme tweaks that follow the OS light/dark palette
+- Example (starter): Commented starter skin — copy the `example/` folder to a new name and edit `skin.qss` / `skin.ini`
 
 Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin.
 
-**Open Skins Folder** opens `~/.config/linuxtrack/skins/` and creates a `README.md` how-to there if needed. To install a custom skin, create a subfolder with a `skin.qss` file (optional `skin.ini` for `@token` colors), then Preview/Apply it from this tab. See that README for selectors and tips.
+**Open Skins Folder** opens `~/.config/linuxtrack/skins/` and seeds `README.md` plus an `example/` starter skin if they are missing. Create a subfolder with a `skin.qss` file (optional `skin.ini` for `@token` colors), then Preview/Apply it from this tab.
 
 ## Logs & Support
 
