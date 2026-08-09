@@ -28,17 +28,19 @@ This section displays detailed information about your LinuxTrack X-IR installati
 
 ## Appearance
 
-Choose how the LinuxTrack GUI looks. Built-in options:
+Choose how the LinuxTrack GUI looks on the **System** tab.
+
+Built-in options:
 
 - System (native): Desktop/platform widget style with no stylesheet (default for new installs)
 - Default: Sparse Fusion theme tweaks that follow the OS light/dark palette
-- Example (Apache cockpit): Demo military HUD look (dark olive panels, amber accents). Copy `example/` to a new name and edit the NOTES in `skin.qss` / `skin.ini`.
-- Example (F-35 glass): Demo modern glass-cockpit look (charcoal panels, cyan symbology). Copy `f35/` to a new name and edit likewise.
-- Example (X-wing cockpit): Demo starfighter panel look (gunmetal, amber scopes, Rebel-red accents). Copy `xwing/` to a new name and edit likewise.
+- Example (Apache cockpit): Demo military HUD look (dark olive panels, amber accents). Folder id `example/`
+- Example (F-35 glass): Demo modern glass-cockpit look (charcoal panels, cyan symbology). Folder id `f35/`
+- Example (X-wing cockpit): Demo starfighter panel look (gunmetal, amber scopes, Rebel-red accents). Folder id `xwing/`
 
-Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin.
+Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin. Non-native skins use the Qt Fusion style for consistent QSS; native restores the platform style.
 
-**Open Skins Folder** opens `~/.config/linuxtrack/skins/` and seeds `README.md` plus the demo skins if needed. Create a subfolder with a `skin.qss` file (optional `skin.ini` for `@token` colors), then Preview/Apply it from this tab.
+**Open Skins Folder** opens `~/.config/linuxtrack/skins/`, refreshes `README.md`, and refreshes the three demo folders from the app bundle. To make your own skin, **copy** a demo folder to a new name (do not edit demos in place), then edit `skin.qss` and optional `skin.ini` (`@token` colors). Preference is stored in `~/.config/linuxtrack/ltr_gui.conf` under `appearance/skin`.
 
 ## Logs & Support
 

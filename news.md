@@ -24,6 +24,16 @@ Redesigned dialog with live **Pose maps** (Look, Lean, Raise/Roll), mapper-style
 
 New **Restore axis defaults** and **Save as axis defaults** buttons use a separate axis baseline (distinct from the Default profile for new games).
 
+## System tab Appearance skins (2026)
+
+The **System** tab includes an **Appearance** section to select GUI skins:
+
+- **System (native)** (default) or sparse **Default** (palette-aware Fusion tweaks)
+- Demo themes: **Apache cockpit**, **F-35 glass**, and **X-wing cockpit**
+- **Preview** / **Apply** / **Cancel**, plus **Open Skins Folder** (`~/.config/linuxtrack/skins/`) with a seeded README and copy-to-customize demos
+
+See [System Information](misc).
+
 ## System tab troubleshooting (2026)
 
 - **Video_on Delay Timing** and **Reset USB device before starting tracking** moved to the **System** tab under **Troubleshooting** (no longer on Device Setup).
