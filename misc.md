@@ -26,6 +26,17 @@ This section displays detailed information about your LinuxTrack X-IR installati
 - Copy System Info to Clipboard: Copies all system information to clipboard for easy sharing when reporting issues
 - Refresh: Updates the system information display with current data
 
+## Appearance
+
+Choose how the LinuxTrack GUI looks. Built-in options:
+
+- System (native): Desktop/platform widget style with no stylesheet (default for new installs)
+- Default: Sparse Fusion theme tweaks that follow the OS light/dark palette
+
+Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin.
+
+**Open Skins Folder** opens `~/.config/linuxtrack/skins/` and creates a `README.md` how-to there if needed. To install a custom skin, create a subfolder with a `skin.qss` file (optional `skin.ini` for `@token` colors), then Preview/Apply it from this tab. See that README for selectors and tips.
+
 ## Logs & Support
 
 Use these controls when collecting diagnostics for bug reports or local troubleshooting.
