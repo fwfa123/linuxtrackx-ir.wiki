@@ -34,6 +34,7 @@ Choose how the LinuxTrack GUI looks. Built-in options:
 - Default: Sparse Fusion theme tweaks that follow the OS light/dark palette
 - Example (Apache cockpit): Demo military HUD look (dark olive panels, amber accents). Copy `example/` to a new name and edit the NOTES in `skin.qss` / `skin.ini`.
 - Example (F-35 glass): Demo modern glass-cockpit look (charcoal panels, cyan symbology). Copy `f35/` to a new name and edit likewise.
+- Example (X-wing cockpit): Demo starfighter panel look (gunmetal, amber scopes, Rebel-red accents). Copy `xwing/` to a new name and edit likewise.
 
 Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin.
 
