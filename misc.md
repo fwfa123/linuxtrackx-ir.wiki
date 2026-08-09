@@ -4,7 +4,7 @@ System
 
 This pane provides comprehensive system information and advanced troubleshooting options for LinuxTrack X-IR.
 
-| ![System tab showing System Information, Logs & Support, Troubleshooting (including Video_on Delay Timing and Do usbreset before start tracking), and Utilities.](images/system.png) |
+| ![System tab showing System Information, Logs & Support, Troubleshooting (including Video_on Delay Timing and Reset USB device before starting tracking), and Utilities.](images/system.png) |
 
 ## LinuxTrack System Information
 
@@ -57,7 +57,7 @@ Advanced options for troubleshooting tracking and performance issues.
 ### TrackIR Initialization
 
 - Video_on Delay Timing: On the System tab under Troubleshooting, choose Default (no delay) for most TrackIR devices. Select Manual to expose a microseconds spinbox if camera LEDs fail to activate properly after Start. See the TrackIR setup guide for screenshots and suggested values.
-- Do usbreset before start tracking: Opt-in checkbox (unchecked by default). Enable this if your TrackIR camera stays dark after pressing Start, or the log shows repeated "Data receive request timed out" messages (GitLab issue #51, especially TrackIR 5 v2, USB ID 131d:0158). LinuxTrack issues a USB bus reset before TrackIR initialization — the same effect as unplugging and replugging the device, or running usbreset 131d:0158 manually. Check the box to enable; uncheck to disable. This addresses a wedged USB state and is not the same fix as Video_on Delay timing (LED activation); you may need one or both depending on your symptoms.
+- Reset USB device before starting tracking: Opt-in checkbox (unchecked by default). Enable this if your TrackIR camera stays dark after pressing Start, or the log shows repeated "Data receive request timed out" messages (GitLab issue #51, especially TrackIR 5 v2, USB ID 131d:0158). LinuxTrack issues a USB bus reset before TrackIR initialization — the same effect as unplugging and replugging the device, or running usbreset 131d:0158 manually. Check the box to enable; uncheck to disable. This addresses a wedged USB state and is not the same fix as Video_on Delay timing (LED activation); you may need one or both depending on your symptoms.
 
 ## Utilities
 
@@ -103,7 +103,7 @@ To optimize LinuxTrack X-IR performance:
 - Use legacy computation methods if experiencing issues with newer algorithms
 - Lower Tracking rate (FPS) on the Tracking setup tab if you want fewer pose/preview updates and less CPU use
 - Disable preview windows if you don't need them
-- On the System tab, enable Do usbreset before start tracking if the TrackIR camera preview stays dark after Start (see Troubleshooting above)
+- On the System tab, enable Reset USB device before starting tracking if the TrackIR camera preview stays dark after Start (see Troubleshooting above)
 
 ## Log Files
 

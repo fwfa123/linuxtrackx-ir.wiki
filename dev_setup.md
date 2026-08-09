@@ -134,7 +134,7 @@ Once properly installed, you won't see the permission setup dialog again, and yo
 
 Several TrackIR-specific troubleshooting controls live on the System tab under Troubleshooting, not on Device Setup. See the System tab help for the full list. Two settings are especially relevant during TrackIR setup:
 
-Do usbreset before start tracking — try this if the camera stays dark after Start or the log floods with "Data receive request timed out" (GitLab issue #51, common on TrackIR 5 v2). Off by default; check to enable.
+Reset USB device before starting tracking — try this if the camera stays dark after Start or the log floods with "Data receive request timed out" (GitLab issue #51, common on TrackIR 5 v2). Off by default; check to enable.
 Video_on Delay Timing — try Manual mode if camera LEDs fail to activate properly (documented below with screenshots).
 
 ## Video_on Delay Timing

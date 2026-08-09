@@ -26,8 +26,8 @@ New **Restore axis defaults** and **Save as axis defaults** buttons use a separa
 
 ## System tab troubleshooting (2026)
 
-- **Video_on Delay Timing** and **Do usbreset before start tracking** moved to the **System** tab under **Troubleshooting** (no longer on Device Setup).
-- **Do usbreset before start tracking** is opt-in (unchecked by default) for TrackIR units that stay dark after Start or log repeated **"Data receive request timed out"** messages (GitLab issue #51, especially TrackIR 5 v2).
+- **Video_on Delay Timing** and **Reset USB device before starting tracking** moved to the **System** tab under **Troubleshooting** (no longer on Device Setup).
+- **Reset USB device before starting tracking** is opt-in (unchecked by default) for TrackIR units that stay dark after Start or log repeated **"Data receive request timed out"** messages (GitLab issue #51, especially TrackIR 5 v2).
 - In-app help and wiki screenshots updated. See [System Information](System.md) and [Tracker Setup](dev_setup.md).
 
 ## LinuxTrack X-IR v2.0.1 - Webcam, Face Tracking, and AppImage (2026)
