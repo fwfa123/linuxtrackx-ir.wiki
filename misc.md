@@ -32,7 +32,7 @@ Choose how the LinuxTrack GUI looks. Built-in options:
 
 - System (native): Desktop/platform widget style with no stylesheet (default for new installs)
 - Default: Sparse Fusion theme tweaks that follow the OS light/dark palette
-- Example (starter): Commented starter skin — copy the `example/` folder to a new name and edit `skin.qss` / `skin.ini`
+- Example (Apache cockpit): Demo military HUD look (dark olive panels, amber accents). Copy the `example/` folder to a new name and edit `skin.qss` / `skin.ini` (files include NOTES).
 
 Use **Preview** to try a skin without saving, **Apply** to persist it, and **Cancel** to restore the last applied skin.
 
