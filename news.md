@@ -2,6 +2,16 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR v2.2.1 - New custom skins (2026)</h2>
+
+### New custom skins
+
+New json driven Theme access on the System Tab
+
+### WOW64 firmware install failure
+
+The firmware wizard no longer forces a 32-bit Wine prefix, and TIR5V2 (131d:0158) will accept tir5.fw as well as tir5v2.fw.gz.
+
 ## LinuxTrack X-IR v2.2.0 - OpenTrack UDP and Controller Hotkeys (2026)
 
 ### OpenTrack / FreeTrack UDP Bridge

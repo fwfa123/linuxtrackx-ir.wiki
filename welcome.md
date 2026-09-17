@@ -6,7 +6,7 @@ First of all, thank you for using LinuxTrack X-IR , a head-tracking software spe
 
 LinuxTrack X-IR allows you to use your TrackIR device as a head-tracking device, facilitating view control in simulators (flight, racing) or any other type of software. The application provides seamless integration with modern Linux distributions and gaming platforms.
 
-See [What's new?](news) for **v2.2.0** highlights: OpenTrack / FreeTrack UDP output and controller/HOTAS global hotkeys for Pause/Resume and Recenter.
+See [What's new?](news) for **v2.2.1** highlights: Theme Skins and WOW64 firmware install fix.
 
 ## Supported Applications
 
