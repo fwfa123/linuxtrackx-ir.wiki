@@ -6,6 +6,7 @@
 - [[Tracker Setup|dev_setup]]
 - [[TrackIR Permissions|trackir_permissions]]
 - [[Model Setup|model_setup]]
+- [[6DOF tuning|sixdof_tuning]]
 - [[Tracking Setup|axes_setup]]
 - [[TrackIR firmware and Wine integration|extractor]]
 - [[Gaming Tab|gaming_tab]]

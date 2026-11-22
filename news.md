@@ -2,6 +2,31 @@
 
 This page summarizes the most notable changes in the LinuxTrack X-IR software.
 
+## LinuxTrack X-IR v3.0.1 - macOS support and Wine fixes (2026)
+
+### Documentation
+New [6DOF tuning](sixdof_tuning) help page for three-point Cap and Clip users and OpenTrack migrants: head-center (neck) pan tuning vs **translation/rotation alignment** on the System tab, Cap slider reference, and Pose map guidance. Model Setup, Tracking Setup, System, and Welcome pages cross-link to it; help TOC lists **6DOF tuning** after Model Setup.
+
+### macOS
+Merged PR #8 from wilmai: native IOUSBHost backend, USB transport split, and a native TrackIR extractor including TIR5V2 and TIR5V3 support.
+
+### Wine / launchers
+The tracking master no longer shuts down when the last game client disconnects; matches TrackIR behavior and keeps the camera up across mission restarts (e.g. Assetto Corsa, Content Manager).
+
+### Wine / DCS — lean alignment
+Alignment updates reach the MinGW NPClient even when profile axes are not ready yet, and control messages are no longer dropped behind a partial pose write, so **Disable translation/rotation alignment** changes in-game lean.
+
+## LinuxTrack X-IR v3.0.0 - Embedded Profile curves (2026)
+
+### Tracking setup
+Axis curves are embedded in the Tracking setup tab (no separate Detailed Axes window). The slim header keeps **Tracking rate**, **Common smoothing**, and Copy / Restore / Save. Per-axis **Enable** and **Invert** live on each curve page with Sensitivity, Smoothing, Limits, and the point editor.
+
+### Pose maps sidebar
+**Pose maps** (Look, Lean, Raise/Roll) sit in a vertical column beside the curve editor to save vertical space. Live pose remains collapsible. Pan / head-center tuning stays on the Model Setup tab. The Profile tab scrolls on short displays.
+
+### Local security
+The tracker socket accepts only the same user. Profile titles that contain a newline are rejected, and the install path is read only from a `Prefix` line. Firmware names such as `..` are not extracted. TrackIR and PS3 Eye device nodes are no longer world-writable; the logged-in desktop user still receives access, and the permission dialog still adds `plugdev`, `input`, etc.
+
 ## LinuxTrack X-IR v2.2.1 - New custom skins (2026)</h2>
 
 ### New custom skins

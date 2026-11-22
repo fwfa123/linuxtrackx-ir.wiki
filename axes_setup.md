@@ -56,6 +56,6 @@ The higher the sensitivity is, the smaller head movement will be necessary for t
 - **Live pose** (region 3, collapsible) shows measured, curved, and filtered values for each axis.
 - **Pose maps** (region 11, collapsible column to the right of the curve editor) — Look, Lean, and Raise/Roll maps are stacked vertically. Each map uses a dark plot with a center crosshair, teal guide rings, and a **red flat-response region** at the middle. That red area is the flat prefix of the response curves for the map's axes (near-zero output along the curve, e.g. Look uses yaw and pitch); editing those curve points updates the overlay. Teal rings are decorative guides out to the axis limits. A green dot shows the current measured or filtered position (selectable from the drop-down). When Pose maps are collapsed, use the **Pose maps** button next to Recenter to show them again.
 - **Recenter** recenters the current head pose.
-- Clip/Cap **head-center (pan) tuning** lives on the **Model Setup** tab, not here.
+- **3 Point Cap / 3 Point Clip** (documented as "three-point Cap/Clip") **head-center (pan) tuning** lives on the **Model Setup** tab, not here.
 
 All the controls have immediate effect on the tracking, so you can directly see the impact of the change. Also note, that while it is possible to run ltr\_gui in parallel with a client program/game, it is not recommended. The tracking does work without the GUI running, unlike other popular alternatives (NP, FreeTrack, FaceTrack NoIR...).

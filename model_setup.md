@@ -4,8 +4,8 @@ The second step to take is to select the "model" to use. Model is sort of a mark
 
 There are several available model types:
 
-- Three point Cap - provides 6 degrees of freedom
-- Three point Clip - provides 6 degrees of freedom
+- **3 Point Cap** (documented as "three-point Cap") — provides 6 degrees of freedom
+- **3 Point Clip** (documented as "three-point Clip") — provides 6 degrees of freedom
 - Single point - provides only 2 degrees of freedom, but the highest precision
 - Face - provides 3 degrees of freedom
 
@@ -16,6 +16,13 @@ If you intend to build a model on your own, look at the FreeTrack project pages 
 | ![Model setup pane.](images/Model.png) |
 
 There are several predefined models - "NP TrackClip", "NP TrackClip Pro", "Face", "Single point reflective" and "Single LED" - if you use one of those, just select the one of your choice in the Model Name combo box and you can continue to the next pane.
+
+**Predefined model name → model type mapping:**
+
+- **"NP TrackClip"** → Model-type `Cap` — corresponds to **3 Point Cap** (cap-mounted, passive reflector)
+- **"NP TrackClip Pro"** → Model-type `Clip` — corresponds to **3 Point Clip** (clip-mounted side device, active IR LEDs)
+
+*Note: "TrackClip" uses the **Cap** model type — only "TrackClip **Pro**" uses **Clip**. The product name "TrackClip" does not indicate the underlying model type.*
 
 If none of the predefined models suits you, you can define your own.
 
