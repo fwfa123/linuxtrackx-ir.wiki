@@ -29,6 +29,8 @@ Cap models expose **two** sliders (no lateral `Head-X`; the cap is treated as ce
 
 Procedure (halving the interval, dead zones): [Model Setup](model_setup.md) → Model Tweaking.
 
+![Three point Cap finetuning panel showing Head-Y and Head-Z sliders on the Model Setup tab](images/CapFinetuning.png)
+
 ## Pan tuning on 3 Point Clip
 
 Clip models add a third slider and **Head-X** (clip on left or right). See [Model Setup](model_setup.md) for the Clip walkthrough.
